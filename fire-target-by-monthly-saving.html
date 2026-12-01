@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" as="image" href="banner.jpg" fetchpriority="high">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://taisha-ordinary.github.io/fire-blog/fire-target-by-monthly-saving.html">
+<title>毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表 | FIRE Notes</title>
+<meta name="description" content="毎月の積立額10万〜40万円ごとに、資産0円から目標7,500万円までのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算式で、積立を5万円増やしたときに縮む年数、途中で積立額を増やす・減らす場合、利回り±1%・物価上昇率の感度も並べた（モデルケースの単純計算）。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FIRE Notes">
+<meta property="og:title" content="毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表">
+<meta property="og:description" content="毎月の積立額10万〜40万円ごとに、資産0円から目標7,500万円までのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算式で、積立を5万円増やしたときに縮む年数、途中で積立額を増やす・減らす場合、利回り±1%・物価上昇率の感度も並べた（モデルケースの単純計算）。">
+<meta property="og:url" content="https://taisha-ordinary.github.io/fire-blog/fire-target-by-monthly-saving.html">
+<meta property="og:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Taisha_ordinary">
+<meta name="twitter:title" content="毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表">
+<meta name="twitter:description" content="毎月の積立額10万〜40万円ごとに、資産0円から目標7,500万円までのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算式で、積立を5万円増やしたときに縮む年数、途中で積立額を増やす・減らす場合、利回り±1%・物価上昇率の感度も並べた（モデルケースの単純計算）。">
+<meta name="twitter:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- t10-condition-table -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表",
+  "description": "毎月の積立額10万〜40万円ごとに、資産0円から目標7,500万円までのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算式で、積立を5万円増やしたときに縮む年数、途中で積立額を増やす・減らす場合、利回り±1%・物価上昇率の感度も並べた（モデルケースの単純計算）。",
+  "image": "https://taisha-ordinary.github.io/fire-blog/banner.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Taisha_ordinary"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FIRE Notes",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://taisha-ordinary.github.io/fire-blog/avatar.png"
+    }
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://taisha-ordinary.github.io/fire-blog/fire-target-by-monthly-saving.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "毎月10万円の積立で、FIREまで何年かかりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "生活費月25万円・目標7,500万円（引出率4%）・利回り年4%・物価上昇率年2%・資産0円から始めるモデルケースでは、30年以内に届かない計算になる。物価上昇を0%にしても届かず、年2%の前提では手取りが一定のまま生活費だけが上がるため、18年目に積立がマイナスになる。1年目の積立が月20万円なら27年、30万円なら18年になる。税金・社会保険料・年金などは入れていない単純計算で、将来の結果を約束するものではない。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "毎月の積立を1万円増やすと、どれくらい効きますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "このモデルでは、毎月1万円の上乗せで20年後の資産が約357万円増え、これはもとの積立額によらず同じだった。到達年数への効き方は段階で違い、積立を月20万円から25万円に増やすと27年が21年に、月35万円から40万円では15年が14年になる。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "積立は、後から増やすのと先に多く積むのとで、どちらが早く届きますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最初の10年と11年目以降の積立額を入れ替えて比べると、先に多く積むほうが早かった。15万円→25万円は24年、25万円→15万円は23年、10万円→30万円は24年、30万円→10万円は22年。ただし差は1〜2年で、積立額そのものを増やした場合の差より小さい。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://taisha-ordinary.github.io/fire-blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お金・FIRE",
+      "item": "https://taisha-ordinary.github.io/fire-blog/complete-guide.html#cat-money"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表"
+    }
+  ]
+}
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KVWHJLPW');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVWHJLPW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav class="global-nav" aria-label="サイトナビ">
+<button type="button" class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalNavInner">
+<span class="nav-toggle-bars"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+メニュー
+</button>
+<div class="global-nav-inner" id="globalNavInner">
+<a href="index.html">ホーム</a>
+<a href="complete-guide.html#cat-relocation">移住</a>
+<a href="complete-guide.html#cat-money">お金・FIRE</a>
+<a href="complete-guide.html#cat-work">仕事・ブログ運営</a>
+<a href="complete-guide.html#cat-kanazawa">金沢の暮らし</a>
+<a href="fire-simulator.html">ツール</a>
+<a href="profile.html">プロフィール</a>
+<a href="https://x.com/Taisha_ordinary" target="_blank" rel="noopener" class="x-sidebar-handle">𝕏 Xでフォロー</a>
+</div>
+</nav>
+<script src="nav-toggle.js" defer></script>
+<div class="banner">
+  <img src="banner.jpg" alt="" width="1983" height="793" fetchpriority="high" decoding="async">
+</div>
+<div class="wrap">
+
+  <article>
+    <header class="article-header">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="complete-guide.html#cat-money">お金・FIRE</a></li>
+          <li><span aria-current="page">毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表</span></li>
+        </ol>
+      </nav>
+      <div class="post-meta">2026.12.01 — お金・FIRE</div>
+      <h1 class="article-title">毎月の積立額でFIREまで何年？月10万〜40万円の到達年数と、1万円の差・途中で増減した場合の早見表</h1>
+
+      <div class="article-tags"><a class="tag-pill" href="index.html?tag=資産形成">#資産形成</a><a class="tag-pill" href="index.html?tag=積立">#積立</a><a class="tag-pill" href="index.html?tag=シミュレーション">#シミュレーション</a></div>
+    </header>
+
+    <div class="article-body">
+      <nav class="article-toc" aria-label="目次">
+        <p class="article-toc-title">目次</p>
+        <ol>
+          <li><a href="#h2-1">表①：毎月の積立額と、10年後・20年後の資産、到達年数</a></li>
+          <li><a href="#h2-2">表②：積立を5万円増やすと、何年縮むか（1万円の差の効き方）</a></li>
+          <li><a href="#h2-3">表③：利回りを3%・4%・5%に変えたときの到達年数</a></li>
+          <li><a href="#h2-4">表④：途中で積立額を増やす・減らす場合</a></li>
+          <li><a href="#h2-5">表⑤：物価上昇率を変えた場合と、30年目の積立額</a></li>
+          <li><a href="#h2-6">計算式と前提：表の数字の出し方</a></li>
+          <li><a href="#h2-7">積立額ごとの考え方：表から読み取れること</a></li>
+          <li><a href="#h2-8">この表に入っていないもの</a></li>
+          <li><a href="#h2-9">よくある質問</a></li>
+        </ol>
+      </nav>
+
+      <p>
+        毎月いくら積み立てれば、FIREまで何年かかるのか。同じ目標額でも、毎月の積立額が5万円違うだけで到達年数は数年単位で変わり、積立額が少ないと物価上昇に追いつけずに届かないこともある。このページでは、資産0円から始めて、1年目の毎月の積立額を月10万円から40万円まで7段階に分け、目標7,500万円までの到達年数を早見表にした。あわせて、積立を増やしたときに縮む年数、利回りと物価上昇率を変えたときの年数、途中で積立額を増やす・減らす場合の年数も並べた。
+      </p>
+      <p>
+        <strong>このページの数字はすべて、モデルケースの単純計算です。</strong>このブログの運営者の資産・収入・家計の数字ではなく、特定の投資や金融商品をすすめる投資助言でもありません。税金・社会保険料・年金・運用成績の振れ幅などは入れておらず、将来の結果を約束するものではありません。自分の条件での目安は、表のあとのシミュレーターで確かめてください。
+      </p>
+
+      <a class="sim-article-cta" href="fire-simulator.html" data-cta-location="fire_target_saving">
+        <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+        <p class="sim-article-cta-title">自分の積立額で、到達年数を試算する</p>
+        <p class="sim-article-cta-desc">この早見表と同じ計算式です。手取り月収・生活費・現在の資産・利回り・物価上昇率を自分の数字に変えて、FIRE到達年数を無料で比較できます。</p>
+        <span class="sim-article-cta-btn">無料で試算する ›</span>
+      </a>
+
+      <h2 id="h2-1">表①：毎月の積立額と、10年後・20年後の資産、到達年数</h2>
+      <p>
+        FIRE後の生活費を月25万円（年300万円）に置き、引出率4%で割った7,500万円を目標にした。毎月の積立額は「手取り月収−生活費」で、たとえば積立20万円の行は手取り月45万円・生活費月25万円にあたる。運用利回りは年4%、物価上昇率は年2%で、どちらも<a href="fire-simulator.html">地方移住×FIREシミュレーター</a>の初期値と同じ。すでに資産がある場合の年数は<a href="fire-target-by-current-assets.html">資産0〜5,000万円の早見表</a>にまとめてある。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="毎月の積立額別・10年後と20年後の資産とFIRE到達年数（資産0円から・モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">1年目の毎月の積立額</th><th scope="col">10年後の資産</th><th scope="col">20年後の資産</th><th scope="col">目標7,500万円への到達年数</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>月10万円</td><td>1,124万円</td><td>1,929万円</td><td>30年超</td></tr>
+            <tr><td>月15万円</td><td>1,844万円</td><td>3,716万円</td><td>30年超</td></tr>
+            <tr><td>月20万円</td><td>2,565万円</td><td>5,503万円</td><td>27年</td></tr>
+            <tr><td>月25万円</td><td>3,285万円</td><td>7,289万円</td><td>21年</td></tr>
+            <tr><td>月30万円</td><td>4,005万円</td><td>9,076万円</td><td>18年</td></tr>
+            <tr><td>月35万円</td><td>4,726万円</td><td>10,863万円</td><td>15年</td></tr>
+            <tr><td>月40万円</td><td>5,446万円</td><td>12,649万円</td><td>14年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sim-section-note">「30年超」は、30年以内に目標へ届かない計算になった条件。積立額は1年目の値で、手取りは一定のまま生活費だけが物価上昇の分だけ増えるため、2年目以降の毎月の積立は少しずつ減っていく。</p>
+      <p>
+        積立月20万円なら27年、30万円なら18年、40万円なら14年で届く。一方、月10万円と15万円は30年以内に届かない計算になった。20年後の資産で見ても、月10万円は1,929万円、月20万円は5,503万円、月30万円は9,076万円で、積立額の差は年を追うごとに大きな資産の差になって表れる。
+      </p>
+      <p>
+        月10万円の行は、物価上昇を0%にしても30年以内には届かない（表⑤）。そのうえ物価上昇2%の前提では、手取り35万円・生活費25万円の家計は18年目に生活費が手取りを上回り、積立がマイナス（資産からの持ち出し）になる。資産は27年目の2,128万円をピークに減り始め、30年後は2,075万円になる。積立額が少ないと、物価上昇で積立そのものが細っていく。
+      </p>
+
+      <h2 id="h2-2">表②：積立を5万円増やすと、何年縮むか（1万円の差の効き方）</h2>
+      <p>
+        表①の隣り合う行どうしを比べ、毎月の積立を5万円増やしたときに、20年後の資産と到達年数がどれだけ変わるかを並べた。条件は表①と同じ（資産0円・利回り年4%・物価上昇率年2%）。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="毎月の積立を5万円増やしたときの20年後の資産の差と到達年数の変化（モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">1年目の毎月の積立額の変化</th><th scope="col">20年後の資産の差</th><th scope="col">到達年数（増やす前→後）</th><th scope="col">縮む年数</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>月10万円→15万円</td><td>1,787万円</td><td>30年超→30年超</td><td>—</td></tr>
+            <tr><td>月15万円→20万円</td><td>1,787万円</td><td>30年超→27年</td><td>—</td></tr>
+            <tr><td>月20万円→25万円</td><td>1,787万円</td><td>27年→21年</td><td>6年</td></tr>
+            <tr><td>月25万円→30万円</td><td>1,787万円</td><td>21年→18年</td><td>3年</td></tr>
+            <tr><td>月30万円→35万円</td><td>1,787万円</td><td>18年→15年</td><td>3年</td></tr>
+            <tr><td>月35万円→40万円</td><td>1,787万円</td><td>15年→14年</td><td>1年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sim-section-note">「—」は、増やす前か後の少なくとも一方が30年以内に届かない行。</p>
+      <p>
+        20年後の資産の差は、どの行も同じ1,787万円になる。毎月1万円あたりに直すと、20年後の資産を約357万円押し上げる計算で、そのうち積み立てた元本は240万円、残りが運用益だ。この金額は、もとの積立が月10万円でも月20万円でも変わらない。
+      </p>
+      <p>
+        一方で、縮む年数は段階によって大きく違う。月20万円→25万円では27年が21年になり6年縮むのに、月35万円→40万円では15年が14年になり、縮むのは1年だけ。月15万円→20万円は、30年以内に届かない計算が27年で届く計算に変わる行だ。同じ1万円でも、目標まで遠い段階ほど年数への効き目が大きく、近い段階では小さい。年数で見ると増やす効果が薄れたように見えても、金額としての効き方は変わっていない。
+      </p>
+
+      <h2 id="h2-3">表③：利回りを3%・4%・5%に変えたときの到達年数</h2>
+      <p>
+        運用利回りを年3%・4%・5%に変えて到達年数を並べた。条件は資産0円・物価上昇率年2%。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="毎月の積立額別・運用利回り別のFIRE到達年数（資産0円・物価上昇率年2%・モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">1年目の毎月の積立額</th><th scope="col">利回り年3%</th><th scope="col">利回り年4%</th><th scope="col">利回り年5%</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>月15万円</td><td>30年超</td><td>30年超</td><td>30年超</td></tr>
+            <tr><td>月20万円</td><td>30年超</td><td>27年</td><td>24年</td></tr>
+            <tr><td>月25万円</td><td>23年</td><td>21年</td><td>19年</td></tr>
+            <tr><td>月30万円</td><td>19年</td><td>18年</td><td>16年</td></tr>
+            <tr><td>月35万円</td><td>16年</td><td>15年</td><td>14年</td></tr>
+            <tr><td>月40万円</td><td>14年</td><td>14年</td><td>13年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        積立月20万円では、4%で27年、5%で24年、3%では30年超になる。積立月40万円では14年・14年・13年（3%・4%・5%）で、ほとんど動かない。積立額が大きいほど到達までの期間が短く、利回りの差が積み重なる時間も短いためだ。月15万円の行は、利回り5%でも30年超のまま。手取りが一定で積立が細っていく家計では、利回りの前提を上げても届きにくい。
+      </p>
+
+      <h2 id="h2-4">表④：途中で積立額を増やす・減らす場合</h2>
+      <p>
+        実際の家計では、昇給や子どもの進学などで積立額が途中で変わる。そこで、最初の10年と11年目以降で毎月の積立額を変えた場合を計算した。「15万円→11年目から25万円」は、1年目の積立を15万円で始め、11年目の毎月の積立が25万円になるよう手取りを変え、その後はまた手取り一定（生活費だけが物価上昇の分増える）にした計算。条件は資産0円・利回り年4%・物価上昇率年2%。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="途中で毎月の積立額を変えた場合の10年後と20年後の資産とFIRE到達年数（モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">積立額の変え方</th><th scope="col">10年後の資産</th><th scope="col">20年後の資産</th><th scope="col">到達年数</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>ずっと手取り一定（1年目20万円）</td><td>2,565万円</td><td>5,503万円</td><td>27年</td></tr>
+            <tr><td>11年目に積立を20万円に戻す</td><td>2,565万円</td><td>6,291万円</td><td>23年</td></tr>
+            <tr><td>15万円→11年目から25万円</td><td>1,844万円</td><td>5,945万円</td><td>24年</td></tr>
+            <tr><td>25万円→11年目から15万円</td><td>3,285万円</td><td>6,637万円</td><td>23年</td></tr>
+            <tr><td>10万円→11年目から30万円</td><td>1,124万円</td><td>5,599万円</td><td>24年</td></tr>
+            <tr><td>30万円→11年目から10万円</td><td>4,005万円</td><td>6,983万円</td><td>22年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        1行目と2行目の差は、物価上昇に合わせて手取りを上げられるかどうかの差だ。手取りが一定のままだと27年、11年目に積立を20万円に戻せると23年で、4年縮む。20年後の資産も5,503万円と6,291万円で、788万円の差になる。
+      </p>
+      <p>
+        3行目と4行目は、前半と後半の積立額を入れ替えた組み合わせ。後から増やす（15万円→25万円）と24年、先に多く積む（25万円→15万円）と23年。20年後の資産は5,945万円と6,637万円で、692万円の差になる。10万円と30万円を入れ替えた5行目と6行目では24年と22年、20年後の資産の差は1,384万円まで広がる。
+      </p>
+      <p>
+        先に多く積んだ分は、それだけ長く運用に回るため、前半と後半を入れ替えただけでも先に積んだほうが早く届く。ただし到達年数の差は1〜2年で、表②で積立額そのものを月20万円から25万円に増やしたときの差（6年）ほどは大きくない。
+      </p>
+
+      <h2 id="h2-5">表⑤：物価上昇率を変えた場合と、30年目の積立額</h2>
+      <p>
+        物価上昇率を年0%・2%・3%に変えて到達年数を並べ、右端に、物価上昇2%のとき30年目の毎月の積立がいくらまで細るかを入れた。条件は資産0円・利回り年4%。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="毎月の積立額別・物価上昇率別のFIRE到達年数と30年目の毎月の積立（資産0円・利回り年4%・モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">1年目の毎月の積立額</th><th scope="col">物価上昇 0%</th><th scope="col">物価上昇 年2%</th><th scope="col">物価上昇 年3%</th><th scope="col">30年目の毎月の積立（物価上昇2%）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>月10万円</td><td>30年超</td><td>30年超</td><td>30年超</td><td>−9.4万円</td></tr>
+            <tr><td>月15万円</td><td>26年</td><td>30年超</td><td>30年超</td><td>−4.4万円</td></tr>
+            <tr><td>月20万円</td><td>21年</td><td>27年</td><td>30年超</td><td>0.6万円</td></tr>
+            <tr><td>月25万円</td><td>18年</td><td>21年</td><td>24年</td><td>5.6万円</td></tr>
+            <tr><td>月30万円</td><td>16年</td><td>18年</td><td>19年</td><td>10.6万円</td></tr>
+            <tr><td>月35万円</td><td>14年</td><td>15年</td><td>16年</td><td>15.6万円</td></tr>
+            <tr><td>月40万円</td><td>13年</td><td>14年</td><td>14年</td><td>20.6万円</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sim-section-note">30年目の毎月の積立＝手取り月収−生活費25万円×1.02の29乗。マイナスは、生活費が手取りを上回り資産から持ち出している状態。</p>
+      <p>
+        物価上昇0%なら月15万円でも26年で届くが、年2%では30年超になる。生活費25万円は、年2%で上がり続けると30年目には月約44.4万円になる。手取り一定のまま積立月20万円で始めた家計は、30年目の積立が月0.6万円まで細り、物価上昇が年3%なら30年以内に届かない（30年超）。逆に月40万円の行は13年・14年・14年で、物価上昇の前提による差は1年にとどまる。
+      </p>
+
+      <h2 id="h2-6">計算式と前提：表の数字の出し方</h2>
+      <p>
+        5枚の表はどれも、地方移住×FIREシミュレーターのページで動いている計算関数をそのまま使い、条件を入れて出した。使った式と置いた値は次のとおり。
+      </p>
+      <ul>
+        <li>FIRE目標：月25万円の生活費を1年分（300万円）にし、引出率4%で割って7,500万円。30年間この額のままにしている</li>
+        <li>スタート：資産0円。引っ越し費用・家賃・車・教育費はどれも0円</li>
+        <li>1年ごとの資産：前の年の資産に（1＋利回り）を掛け、その年の「手取り月収−生活費」の12か月分を足す。その年の生活費は、25万円に（1＋物価上昇率）を（年数−1）回掛けた額</li>
+        <li>手取り月収：25万円＋1年目の積立額のまま変えない。表④だけは11年目に一度だけ変える</li>
+        <li>置いた値：利回りは年4%（表③は3%・5%も）、物価上昇率は年2%（表⑤は0%・3%も）</li>
+        <li>到達年数：資産が7,500万円以上になった最初の年。30年目までに届かなければ「30年超」と書いた</li>
+      </ul>
+      <p>
+        引出率を3.5%にすると、目標は約8,571万円になり、積立月25万円で23年、30万円で20年、40万円で15年（引出率4%ではそれぞれ21年・18年・14年）かかる。生活費ごとの目標額と引出率の関係は<a href="fire-target-by-living-cost.html">生活費月20〜40万円の早見表</a>にまとめた。
+      </p>
+      <p>
+        シミュレーターで表①〜③・⑤と同じ数字を出すには、家賃・車・教育費・引っ越し費用を0円、生活費を25万円、現在の資産を0円、手取り月収を「25万円＋積立額」にし、利回り・物価上昇率・FIRE目標（7,500万円）・年数（30年）を表と同じ値にする。表④は2回に分けて入力する。1回目は年数を10年にして10年後の資産を出し、2回目は現在の資産をその額、生活費を304,749円（25万円×1.02の10乗）、手取り月収を「その生活費＋11年目からの積立額」、年数を20年にして、出た年数に10年を足す。この方法で到達年数は表と同じになり、資産の額は万円未満の丸めで1万円ほどずれることがある。
+      </p>
+
+      <h2 id="h2-7">積立額ごとの考え方：表から読み取れること</h2>
+      <p>
+        表を積立額の段階ごとに読み直すと、年数を大きく動かしている要素が段階によって入れ替わっている。以下は表から読める一般的な傾向をまとめたもので、それぞれの段階でどうするべきかを勧めるものではない。
+      </p>
+      <h3>積立が月15万円以下の段階</h3>
+      <p>
+        表①のとおり、この段階は物価上昇2%の前提では30年以内に届かない。表③では月15万円の行が利回り5%でも届かず、表⑤で物価上昇を0%にすると月15万円は26年で届く。この段階では、利回りの前提より、積立が物価上昇で細っていくかどうかが年数を左右している。積立額は「手取り−生活費」なので、手取りを上げる方向と生活費を下げる方向のどちらからでも動く。生活費が変わる場合の一例として、住む場所や固定費を見直して毎月の生活費が変わる前提を置くなら、シミュレーターで見直す前と後の2つの条件を並べて年数を比較できる。
+      </p>
+      <h3>積立が月20〜25万円の段階</h3>
+      <p>
+        表②で、5万円の増額による短縮が最も大きかったのがこの段階（月20万円→25万円で6年）。表④でも、11年目に積立を20万円に戻せるかどうかで4年の差が出た。積立の額そのものと、物価上昇に合わせて手取りが増えるかどうかの両方が、年数に大きく効く段階と読める。
+      </p>
+      <h3>積立が月30万円以上の段階</h3>
+      <p>
+        到達年数は18年以下になり、5万円増やしても縮むのは1〜3年。表③・表⑤でも、前提を変えたときの年数の差は月20万円の行より小さかった。この段階では、到達までの年数より、到達した後の取り崩しの前提（引出率や暴落の年の扱い）を確かめておく意味が大きくなる。取り崩しが始まった後の暴落の扱いは<a href="fire-crash-year-withdrawal-guardrail.html">暴落した年の引き出し方を3つのルールで比べた記事</a>、取り崩し率の違いは<a href="fire-withdrawal-rate-comparison.html">4%と3%で比べた記事</a>で書いた。
+      </p>
+
+      <h2 id="h2-8">この表に入っていないもの</h2>
+      <ul>
+        <li>毎年の昇給・賞与の増減・休職：手取りは表④の1回の変更を除いて動かしていない</li>
+        <li>積立の中断：失業・病気・育児などで積立が止まる期間は入れていない</li>
+        <li>税金と社会保険料：運用益への課税や、FIRE後にかかる保険料・住民税は計算の外にある</li>
+        <li>相場の上下：利回りは毎年同じ。平均が同じでも、悪い年がいつ来るかで資産の額は変わる</li>
+        <li>年金・退職金・FIRE後の収入、住宅や車などの大きな出費：すべて0円の扱い</li>
+      </ul>
+      <p>
+        表は「自分の積立額だと、だいたい何年くらいの位置にいるか」をつかむための目安で、これだけで計画を決めるためのものではない。積立額は「手取り−生活費」なので、生活費の側から考える材料として、固定費の見直しの内訳は<a href="side-fire-budget.html">Side FIREの固定費の記事</a>、収入が増えたときの生活費の扱いは<a href="lifestyle-inflation-after-job-change.html">収入が増えたあとの生活水準とライフスタイルインフレの記事</a>、物価上昇が取り崩しの側にどう効くかは<a href="fire-inflation-living-cost-30man.html">月30万円の生活費を物価上昇2%と3%で試算した記事</a>で書いた。
+      </p>
+
+      <h2 id="h2-9">よくある質問</h2>
+      <h3>Q. 毎月10万円の積立で、FIREまで何年かかりますか？</h3>
+      <p>A. 生活費月25万円・目標7,500万円（引出率4%）・利回り年4%・物価上昇率年2%・資産0円から始めるモデルケースでは、30年以内に届かない計算になる。物価上昇を0%にしても届かず、年2%の前提では手取りが一定のまま生活費だけが上がるため、18年目に積立がマイナスになる。1年目の積立が月20万円なら27年、30万円なら18年になる。税金・社会保険料・年金などは入れていない単純計算で、将来の結果を約束するものではない。</p>
+      <h3>Q. 毎月の積立を1万円増やすと、どれくらい効きますか？</h3>
+      <p>A. このモデルでは、毎月1万円の上乗せで20年後の資産が約357万円増え、これはもとの積立額によらず同じだった。到達年数への効き方は段階で違い、積立を月20万円から25万円に増やすと27年が21年に、月35万円から40万円では15年が14年になる。</p>
+      <h3>Q. 積立は、後から増やすのと先に多く積むのとで、どちらが早く届きますか？</h3>
+      <p>A. 最初の10年と11年目以降の積立額を入れ替えて比べると、先に多く積むほうが早かった。15万円→25万円は24年、25万円→15万円は23年、10万円→30万円は24年、30万円→10万円は22年。ただし差は1〜2年で、積立額そのものを増やした場合の差より小さい。</p>
+
+      <p>
+        関連：現在の資産額ごとの到達年数は<a href="fire-target-by-current-assets.html">資産0〜5,000万円の早見表</a>、生活費ごとの必要資産と手取り月収別の到達年数は<a href="fire-target-by-living-cost.html">生活費月20〜40万円の早見表</a>にまとめた。移住の手続きの順序や移住後のお金の動きは<a href="kindle-books.html">Kindle本2冊</a>に、家計の分岐ごとに試算できるExcel版は<a href="products.html">FIRE試算Excelキット</a>にまとめている。
+      </p>
+    </div>
+  </article>
+
+  <aside class="article-end-cta">
+    <a class="sim-article-cta sim-article-cta-bottom" href="fire-simulator.html" data-cta-location="article_bottom_condition_saving">
+      <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+      <p class="sim-article-cta-title">早見表の数字を、自分の積立額に置き換えてみる</p>
+      <p class="sim-article-cta-desc">手取り月収・現在の資産・家賃・生活費を入力すると、いまの場所に住み続けた場合と地方移住した場合で、FIRE到達年数がどれだけ変わるかを無料で比較できます。</p>
+      <span class="sim-article-cta-btn">無料で試算する ›</span>
+    </a>
+  </aside>
+
+
+  <div class="post-extras">
+    <div id="related-posts" class="related-posts"></div>
+    <div id="profile-cta" class="profile-cta-card"></div>
+  </div>
+
+  <footer class="site-footer">
+      © 2026. 金沢で叶える地方移住FIREライフ ／ <a href="privacy-policy.html">プライバシーポリシー</a> ／ <a href="products.html" class="product-cta-link" id="footer_products_link">FIRE試算Excelキット</a> ／ <a href="tokushoho.html">特定商取引法に基づく表記</a>
+    </footer>
+
+</div>
+<script src="related-posts.js"></script>
+</body>
+</html>
