@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img" aria-label="移住に必要な貯金を表す、積み重なる硬貨とスーツケース"><title>移住に必要な貯金を表す、積み重なる硬貨とスーツケース</title><rect width="132" height="100" fill="#fbfaf7"/>
+<rect x="14" y="44" width="46" height="34" rx="4" fill="#e7d6a6" stroke="#b8912f" stroke-width="2"/>
+<path d="M28 44 V36 H46 V44" fill="none" stroke="#8f6f22" stroke-width="2"/>
+<line x1="14" y1="60" x2="60" y2="60" stroke="#8f6f22" stroke-width="1.6"/>
+<rect x="34" y="57" width="6" height="6" fill="#fbfaf7" stroke="#8f6f22" stroke-width="1.4"/>
+<ellipse cx="94" cy="76" rx="20" ry="6" fill="#fbfaf7" stroke="#b8912f" stroke-width="2"/>
+<ellipse cx="94" cy="66" rx="20" ry="6" fill="#e7d6a6" stroke="#b8912f" stroke-width="2"/>
+<ellipse cx="94" cy="56" rx="20" ry="6" fill="#fbfaf7" stroke="#b8912f" stroke-width="2"/>
+<ellipse cx="94" cy="46" rx="20" ry="6" fill="#e7d6a6" stroke="#b8912f" stroke-width="2"/>
+<ellipse cx="94" cy="36" rx="20" ry="6" fill="#fbfaf7" stroke="#8f6f22" stroke-width="2"/>
+<line x1="14" y1="86" x2="118" y2="86" stroke="#e7e5df" stroke-width="2"/>
+</svg>

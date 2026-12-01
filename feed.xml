@@ -6,20 +6,28 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 30 Nov 2026 22:30:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 18:09:33 +0900</lastBuildDate>
+  <item>
+    <title>地方移住に必要な貯金はいくら？初期費用50万円と生活費30万円の月数で目安を出す</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/relocation-savings-needed-initial-cost-living-months.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/relocation-savings-needed-initial-cost-living-months.html</guid>
+    <pubDate>Tue, 01 Dec 2026 21:00:00 +0900</pubDate>
+    <category>移住</category>
+    <description>必要な貯金は「初期費用＋生活費×月数」で出せる。初期費用50万円・生活費月30万円なら、3か月分で140万円、12か月分で410万円。月数は収入の途切れ方で決める。</description>
+  </item>
   <item>
     <title>金沢移住の引っ越し費用50万円は、何か月で元が取れた？家賃差から追加費用を引いて計算</title>
     <link>https://taisha-ordinary.github.io/fire-blog/kanazawa-relocation-moving-cost-payback-months.html</link>
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/kanazawa-relocation-moving-cost-payback-months.html</guid>
-    <pubDate>Mon, 30 Nov 2026 22:30:00 +0900</pubDate>
+    <pubDate>Mon, 30 Nov 2026 21:00:00 +0900</pubDate>
     <category>移住</category>
-    <description>金沢移住の引っ越し費用50万円は、家賃差から追加費用を引くと5〜7か月で回収できる計算。東京往復を足した4条件の回収月数と、計算に入れなかった項目を整理した。</description>
+    <description>引っ越し費用50万円は、家賃差から移住後の追加費用を引くと5〜7か月で回収できる計算になった。賃料差のみ・実質住居費・東京往復ありの4条件で回収月数を並べ、二重計上を避けた手順を示す。</description>
   </item>
   <item>
     <title>子育て世帯の格安SIM、家族の通信費はどこから見直す？乗り換える前に決める3つの順番</title>
     <link>https://taisha-ordinary.github.io/fire-blog/family-mobile-plan-switch-order.html</link>
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/family-mobile-plan-switch-order.html</guid>
-    <pubDate>Mon, 30 Nov 2026 22:00:00 +0900</pubDate>
+    <pubDate>Mon, 30 Nov 2026 21:00:00 +0900</pubDate>
     <category>お金・FIRE</category>
     <description>家族の回線を一度に動かさず、仕事に響かない回線から乗り換え、要の回線は品質と手間を確かめてから動く。固定回線は削らない。格安SIMで月5,020円減らした自分の整理。</description>
   </item>
