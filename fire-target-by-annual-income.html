@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" as="image" href="banner.jpg" fetchpriority="high">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://taisha-ordinary.github.io/fire-blog/fire-target-by-annual-income.html">
+<title>年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表 | FIRE Notes</title>
+<meta name="description" content="年収400〜1,000万円を手取り月収に直し、生活費月20〜30万円ごとのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算関数で算出（モデルケースの単純計算）。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FIRE Notes">
+<meta property="og:title" content="年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表">
+<meta property="og:description" content="年収400〜1,000万円を手取り月収に直し、生活費月20〜30万円ごとのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算関数で算出（モデルケースの単純計算）。">
+<meta property="og:url" content="https://taisha-ordinary.github.io/fire-blog/fire-target-by-annual-income.html">
+<meta property="og:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Taisha_ordinary">
+<meta name="twitter:title" content="年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表">
+<meta name="twitter:description" content="年収400〜1,000万円を手取り月収に直し、生活費月20〜30万円ごとのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算関数で算出（モデルケースの単純計算）。">
+<meta name="twitter:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- t10-condition-table-annual-income -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表",
+  "description": "年収400〜1,000万円を手取り月収に直し、生活費月20〜30万円ごとのFIRE到達年数を早見表にした。地方移住×FIREシミュレーターと同じ計算関数で算出（モデルケースの単純計算）。",
+  "image": "https://taisha-ordinary.github.io/fire-blog/banner.jpg",
+  "author": { "@type": "Person", "name": "Taisha_ordinary" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FIRE Notes",
+    "logo": { "@type": "ImageObject", "url": "https://taisha-ordinary.github.io/fire-blog/avatar.png" }
+  },
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://taisha-ordinary.github.io/fire-blog/fire-target-by-annual-income.html" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "年収400万円で、生活費月20万円ならFIREできますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "この表の条件（初期資産1,000万円・利回り年4%・物価上昇率年2%・生活費のみ）では、30年以内に必要資産に届かない。手取り月27万円では生活費20万円でも月7万円しか残らず、取り崩し前の積み上げが遅いため。計算上のモデルケースで、実際の判断は家計ごとに行う。" }
+    },
+    {
+      "@type": "Question",
+      "name": "年収から手取り月収への換算は正確ですか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "概算。社会保険料・所得税・住民税を大まかに差し引いた目安で、扶養・控除・家族構成・住んでいる自治体で変わる。表の手取り月収は、賞与も含めた年間の手取りを12で割った額。自分の数字は、源泉徴収票などから出した年間の手取りを12で割って置き換え、シミュレーターで試算するのが確実。" }
+    },
+    {
+      "@type": "Question",
+      "name": "家賃・車・教育費は、どう入力すればいいですか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "このページでは生活費を一本にまとめて計算している。シミュレーターでは家賃・生活費・車の維持費・教育費を分けて入力でき、その合計が表の生活費にあたる。" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://taisha-ordinary.github.io/fire-blog/index.html" },
+    { "@type": "ListItem", "position": 2, "name": "お金・FIRE", "item": "https://taisha-ordinary.github.io/fire-blog/complete-guide.html#cat-money" },
+    { "@type": "ListItem", "position": 3, "name": "年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表" }
+  ]
+}
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KVWHJLPW');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVWHJLPW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<nav class="global-nav" aria-label="サイトナビ">
+<button type="button" class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalNavInner">
+<span class="nav-toggle-bars"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+メニュー
+</button>
+<div class="global-nav-inner" id="globalNavInner">
+<a href="index.html">ホーム</a>
+<a href="complete-guide.html#cat-relocation">移住</a>
+<a href="complete-guide.html#cat-money">お金・FIRE</a>
+<a href="complete-guide.html#cat-work">仕事・ブログ運営</a>
+<a href="complete-guide.html#cat-kanazawa">金沢の暮らし</a>
+<a href="fire-simulator.html">ツール</a>
+<a href="profile.html">プロフィール</a>
+<a href="https://x.com/Taisha_ordinary" target="_blank" rel="noopener" class="x-sidebar-handle">𝕏 Xでフォロー</a>
+</div>
+</nav>
+<script src="nav-toggle.js" defer></script>
+<div class="banner">
+  <img src="banner.jpg" alt="" width="1983" height="793" fetchpriority="high" decoding="async">
+</div>
+<div class="wrap">
+
+  <article>
+    <header class="article-header">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="complete-guide.html#cat-money">お金・FIRE</a></li>
+          <li><span aria-current="page">年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表</span></li>
+        </ol>
+      </nav>
+      <div class="post-meta">2026.12.02 — お金・FIRE</div>
+      <h1 class="article-title">年収別にFIREの到達年数を試算：年収400〜1,000万円×生活費月20〜30万円の早見表</h1>
+
+      <div class="article-tags"><a class="tag-pill" href="index.html?tag=資産形成">#資産形成</a><a class="tag-pill" href="index.html?tag=生活費">#生活費</a><a class="tag-pill" href="index.html?tag=手取り">#手取り</a></div>
+    </header>
+
+    <div class="article-body">
+      <nav class="article-toc" aria-label="目次">
+        <p class="article-toc-title">目次</p>
+        <ol>
+          <li><a href="#h2-1">表①：年収を手取り月収に直すと、月の貯蓄はいくらか</a></li>
+          <li><a href="#h2-2">表②：年収と生活費で変わるFIRE到達年数</a></li>
+          <li><a href="#h2-3">表③：利回りが1%ずれると、到達年数はどう動くか</a></li>
+          <li><a href="#h2-4">計算式と前提：シミュレーターの計算関数をそのまま使った</a></li>
+          <li><a href="#h2-5">表の読み方：年収より先に「手取り−生活費」を見る</a></li>
+          <li><a href="#h2-6">この表に入っていないもの</a></li>
+          <li><a href="#h2-7">よくある質問</a></li>
+        </ol>
+      </nav>
+
+      <p>
+        FIREまでの年数は、年収の額面よりも「手取り」と「生活費」の差で決まる。このページでは年収400〜1,000万円を手取り月収に直し、生活費月20〜30万円の組み合わせごとに、FIRE到達年数を並べた。
+      </p>
+      <p>
+        <strong>このページの数字はすべて、モデルケースの単純計算です。</strong>このブログの運営者の年収・資産・家計の数字ではありません。税金の細かい計算や年金、取り崩し後の運用成績は入れておらず、将来の結果を約束するものでもありません。特定の投資や金融商品をすすめる投資助言ではありません。自分の条件での目安は、表のあとのシミュレーターで確かめてください。
+      </p>
+
+      <a class="sim-article-cta" href="fire-simulator.html" data-cta-location="fire_condition_income_top">
+        <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+        <p class="sim-article-cta-title">自分の手取りで、到達年数を試算する</p>
+        <p class="sim-article-cta-desc">手取り月収・生活費・家賃・車・教育費を入力すると、いまの場所に住み続けた場合と地方移住した場合で到達年数を比べられます。無料。</p>
+        <span class="sim-article-cta-btn">無料で試算する ›</span>
+      </a>
+
+      <h2 id="h2-1">表①：年収を手取り月収に直すと、月の貯蓄はいくらか</h2>
+      <p>
+        年収から手取り月収への換算は<strong>概算</strong>です。社会保険料・所得税・住民税を大まかに差し引いた目安で、扶養や控除、家族構成、住んでいる自治体で変わります。手取り月収は賞与も含めた年間の手取りを12で割った額で、毎月の給与明細の差引支給額とは一致しません。自分の数字は、年間の手取りを12で割って置き換えてください。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="年収別の手取り月収と、生活費別の月の貯蓄（概算）">
+          <thead>
+            <tr><th scope="col">年収（額面・概算）</th><th scope="col">手取り月収（概算）</th><th scope="col">生活費20万円のときの月の貯蓄</th><th scope="col">生活費25万円のときの月の貯蓄</th><th scope="col">生活費30万円のときの月の貯蓄</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>400万円</td><td>27万円</td><td>7万円</td><td>2万円</td><td>−3万円</td></tr>
+            <tr><td>500万円</td><td>33万円</td><td>13万円</td><td>8万円</td><td>3万円</td></tr>
+            <tr><td>600万円</td><td>39万円</td><td>19万円</td><td>14万円</td><td>9万円</td></tr>
+            <tr><td>800万円</td><td>50万円</td><td>30万円</td><td>25万円</td><td>20万円</td></tr>
+            <tr><td>1,000万円</td><td>60万円</td><td>40万円</td><td>35万円</td><td>30万円</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sim-section-note">手取り月収は年収の約7〜8割（年収が高いほど割合は下がる）を12で割った概算。「月の貯蓄」は手取り月収から生活費を引いた額。マイナスは、資産を取り崩す計算になることを示す。</p>
+
+      <h2 id="h2-2">表②：年収と生活費で変わるFIRE到達年数</h2>
+      <p>
+        必要資産は「年間の生活費÷4%」（引出率4%）で置いた。生活費月20万円なら6,000万円、25万円なら7,500万円、30万円なら9,000万円。そこまで何年かかるかを、表①の手取り月収で計算した。初期資産は1,000万円、運用利回りは年4%、物価上昇率は年2%で、<a href="fire-simulator.html">地方移住×FIREシミュレーター</a>の初期値と同じ。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="年収別・生活費別のFIRE到達年数（モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">年収（手取り月収）</th><th scope="col">生活費月20万円（目標6,000万円）</th><th scope="col">生活費月25万円（目標7,500万円）</th><th scope="col">生活費月30万円（目標9,000万円）</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>400万円（手取り27万円）</td><td>30年超</td><td>30年超</td><td>30年超</td></tr>
+            <tr><td>500万円（手取り33万円）</td><td>22年</td><td>30年超</td><td>30年超</td></tr>
+            <tr><td>600万円（手取り39万円）</td><td>16年</td><td>28年</td><td>30年超</td></tr>
+            <tr><td>800万円（手取り50万円）</td><td>11年</td><td>17年</td><td>25年</td></tr>
+            <tr><td>1,000万円（手取り60万円）</td><td>9年</td><td>13年</td><td>17年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sim-section-note">「30年超」は、30年以内に目標へ届かない計算になった条件。</p>
+      <p>
+        年収600万円（手取り39万円）の行で見ると、生活費20万円なら16年、25万円なら28年。生活費が月5万円違うだけで、到達年数は約1.75倍に開く。年収800万円（手取り50万円）なら、生活費25万円でも17年で届く。
+      </p>
+
+      <h2 id="h2-3">表③：利回りが1%ずれると、到達年数はどう動くか</h2>
+      <p>
+        表②の中で生活費25万円の列を、運用利回り3%・4%・5%で比べた。目標額は利回りによらず7,500万円のまま。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" aria-label="手取り月収別・利回り別のFIRE到達年数（生活費月25万円、モデルケースの単純計算）">
+          <thead>
+            <tr><th scope="col">手取り月収</th><th scope="col">利回り年3%</th><th scope="col">利回り年4%</th><th scope="col">利回り年5%</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>33万円（年収500万円）</td><td>30年超</td><td>30年超</td><td>30年超</td></tr>
+            <tr><td>39万円（年収600万円）</td><td>30年超</td><td>28年</td><td>23年</td></tr>
+            <tr><td>50万円（年収800万円）</td><td>18年</td><td>17年</td><td>15年</td></tr>
+            <tr><td>60万円（年収1,000万円）</td><td>14年</td><td>13年</td><td>12年</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        年収600万円の行は、利回りが1%違うだけで28年と23年に分かれる。収入が中くらいの家庭ほど、運用の差が到達の可否に効きやすい。一方、年収1,000万円の行は利回りの影響が2年程度にとどまる。
+      </p>
+
+      <h2 id="h2-4">計算式と前提：シミュレーターの計算関数をそのまま使った</h2>
+      <p>
+        表の数字は、<code>fire-simulator.js</code> の計算関数に同じ入力を与えて出した。シミュレーターの計算と一致することを、表の全セルで確認している。前提は次のとおり。
+      </p>
+      <ul>
+        <li>初期資産1,000万円（引っ越し費用は0円）</li>
+        <li>運用利回り年4%（表③では3%・5%）、物価上昇率年2%</li>
+        <li>生活費は一本で入力し、家賃・車の維持費・教育費は0円として計算。シミュレーターではこれらを分けて入れられ、その合計が表の生活費にあたる</li>
+        <li>目標額は生活費×12÷4%（引出率4%）で、物価上昇で引き上げない（シミュレーターと同じ扱い）</li>
+        <li>手取り月収は30年間一定（昇給なし）。生活費だけが毎年2%ずつ上がるので、月の貯蓄は年々少しずつ減っていく</li>
+        <li>30年まで計算し、到達しなければ「30年超」</li>
+      </ul>
+
+      <h2 id="h2-5">表の読み方：年収より先に「手取り−生活費」を見る</h2>
+      <p>
+        年収が上がると、手取りと生活費の差（月の貯蓄）が広がり、目標に届く年数が縮む。表①で年収400万円と600万円の差は、生活費20万円の月の貯蓄で言えば7万円と19万円。貯蓄の差が年々積み上がるので、到達年数の差はもっと大きくなる。
+      </p>
+      <p>
+        反対に、年収400万円で生活費30万円の行は、月の貯蓄がマイナスになる。この条件では、最初の数年は運用益でほぼ横ばいでも、その後は資産が減っていくので、30年以内の到達は計算上むずかしい。収入を増やすか、生活費を下げるか、出発点の資産を増やすかの三つで動かすことになる。
+      </p>
+
+      <h2 id="h2-6">この表に入っていないもの</h2>
+      <ul>
+        <li>税金・社会保険料：FIRE後の住民税・国民健康保険などは含まない。FIRE直後のお金の動きは<a href="fire-first-year-tax-insurance-cash.html">FIRE翌年の住民税・国保・年金を書いた記事</a>にある</li>
+        <li>年金・退職金・副収入：取り崩し期の収入はすべて0円で計算している</li>
+        <li>年収→手取りの換算誤差：表①は概算。扶養や控除で手取りは上下する</li>
+        <li>子どもの教育費・住宅ローン：この表では生活費に含めていない。入れると目標は同じでも貯蓄が減る</li>
+        <li>運用の振れ幅：利回りは毎年一定。実際には暴落の年もある（表③は一定利回りの感度）</li>
+      </ul>
+
+      <h2 id="h2-7">よくある質問</h2>
+      <h3>Q. 年収400万円で、生活費月20万円ならFIREできますか？</h3>
+      <p>A. この表の条件では、30年以内に必要資産（6,000万円）に届かない。手取り月27万円だと、生活費20万円を引いても月7万円しか残らず、積み上げが遅いため。計算上のモデルケースで、実際の判断は家計ごとに行う。</p>
+      <h3>Q. 年収から手取り月収への換算は正確ですか？</h3>
+      <p>A. 概算。社会保険料・所得税・住民税を大まかに差し引いた目安で、扶養・控除・家族構成・住んでいる自治体で変わる。表の手取り月収は、賞与も含めた年間の手取りを12で割った額。自分の数字は、源泉徴収票などから出した年間の手取りを12で割って置き換え、シミュレーターで試算するのが確実。</p>
+      <h3>Q. 家賃・車・教育費は、どう入力すればいいですか？</h3>
+      <p>A. このページでは生活費を一本にまとめて計算している。シミュレーターでは家賃・生活費・車の維持費・教育費を分けて入力でき、その合計が表の生活費にあたる。</p>
+
+      <p>
+        関連：生活費ごとの必要資産は<a href="fire-target-by-living-cost.html">生活費月20〜40万円の早見表</a>にまとめた。手取りの考え方は<a href="net-income-fire-calculation.html">FIREの計算を額面でなく手取りにしている理由</a>、取り崩し率の違いは<a href="fire-withdrawal-rate-comparison.html">4%と3%で比べた記事</a>で書いた。移住の手続きの順序や移住後のお金の動きは<a href="kindle-books.html">Kindle本2冊</a>にまとめている。
+      </p>
+    </div>
+  </article>
+  <aside class="article-end-cta">
+    <a class="sim-article-cta sim-article-cta-bottom" href="fire-simulator.html" data-cta-location="article_bottom_condition_income">
+      <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+      <p class="sim-article-cta-title">手取り月収を入れて、到達年数を比べる</p>
+      <p class="sim-article-cta-desc">表の条件を自分の数字に置き換えて、移住する場合と住み続ける場合の到達年数を無料で比較できます。</p>
+      <span class="sim-article-cta-btn">無料で試算する ›</span>
+    </a>
+  </aside>
+  <div class="post-extras">
+    <div id="related-posts" class="related-posts"></div>
+    <div id="profile-cta" class="profile-cta-card"></div>
+  </div>
+
+  <footer class="site-footer">
+      © 2026. 金沢で叶える地方移住FIREライフ ／ <a href="privacy-policy.html">プライバシーポリシー</a> ／ <a href="products.html" class="product-cta-link" id="footer_products_link">FIRE試算Excelキット</a> ／ <a href="tokushoho.html">特定商取引法に基づく表記</a>
+    </footer>
+
+</div>
+<script src="related-posts.js"></script>
+</body>
+</html>
