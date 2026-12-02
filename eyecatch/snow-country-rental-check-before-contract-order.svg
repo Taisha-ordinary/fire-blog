@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img" aria-label="雪の結晶をあしらった鍵と、確認項目のチェックリストのアイコン"><title>雪の結晶をあしらった鍵と、確認項目のチェックリストのアイコン</title><rect width="132" height="100" fill="#fbfaf7"/>
+<rect x="76" y="14" width="42" height="56" rx="3" fill="#fbfaf7" stroke="#b8912f" stroke-width="2.4"/>
+<path d="M83 28 l4 4 l7 -8" fill="none" stroke="#8f6f22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="99" y1="28" x2="111" y2="28" stroke="#e7d6a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M83 42 l4 4 l7 -8" fill="none" stroke="#8f6f22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="99" y1="42" x2="111" y2="42" stroke="#e7d6a6" stroke-width="3" stroke-linecap="round"/>
+<path d="M83 56 l4 4 l7 -8" fill="none" stroke="#8f6f22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="99" y1="56" x2="111" y2="56" stroke="#e7d6a6" stroke-width="3" stroke-linecap="round"/>
+<circle cx="34" cy="38" r="22" fill="#e7d6a6" stroke="#b8912f" stroke-width="3.2"/>
+<circle cx="34" cy="38" r="14" fill="#fbfaf7" stroke="#e7e5df" stroke-width="1.2"/>
+<g stroke="#b8912f" stroke-width="2" stroke-linecap="round">
+<line x1="34" y1="28" x2="34" y2="48"/><line x1="25.3" y1="33" x2="42.7" y2="43"/><line x1="25.3" y1="43" x2="42.7" y2="33"/></g>
+<circle cx="34" cy="38" r="2" fill="#8f6f22"/>
+<path d="M34 60 L34 88 M34 74 L44 74 M34 84 L42 84" fill="none" stroke="#8f6f22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="10" y1="92" x2="122" y2="92" stroke="#e7e5df" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
