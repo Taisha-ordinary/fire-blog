@@ -268,7 +268,8 @@
         asp_name: a.dataset.aspName || '',
         program_category: a.dataset.programCategory || '',
         article_id: currentFile(),
-        cta_id: a.dataset.ctaId || ''
+        cta_id: a.dataset.ctaId || '',
+        click_location: a.dataset.ctaLocation || ''
       });
     });
   });
