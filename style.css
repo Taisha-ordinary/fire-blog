@@ -1541,3 +1541,46 @@ body.has-r2-bar{padding-bottom:72px;}
 .site-footer{font-size:12px;color:var(--r2-muted);}
 @media (min-width:900px){.r2-hero-visual{height:560px;grid-template-columns:420px 1px 160px;justify-content:center;}.r2-hero-lead,.r2-profile,.r2-profile-note{margin-left:auto;margin-right:auto;}}
 /* ==== redesign-2a ここまで ==== */
+
+/* ==== figures-v1 (2026-12-04) : 記事を図で読ませる部品。apply_figures.py が管理 ==== */
+.fig-summary{background:#26231f;color:#fbfaf7;padding:18px 16px 14px;margin:20px 0 6px;}
+.fig-summary-label{display:block;font-size:12px;color:#e8d9a8;margin-bottom:8px;}
+.fig-eq{display:flex;align-items:flex-end;justify-content:space-between;gap:6px;text-align:center;flex-wrap:nowrap;}
+.fig-eq-item{display:flex;flex-direction:column;line-height:1.3;min-width:0;}
+.fig-eq-item small{font-size:11px;color:#cfc6b4;white-space:nowrap;}
+.fig-eq-item b{font-family:"Shippori Mincho",serif;font-size:clamp(19px,5.6vw,26px);font-weight:700;white-space:nowrap;}
+.fig-eq-item.is-answer small{color:#e8d9a8;}
+.fig-eq-item.is-answer b{color:#e8c56a;font-size:clamp(22px,6.6vw,30px);}
+.fig-eq-op{font-size:20px;color:#b8912f;flex:none;padding-bottom:4px;}
+.fig-summary-note{margin:12px 0 0 !important;font-size:12px;color:#cfc6b4;line-height:1.7;}
+.fig-box{background:#fff;border:1px solid #e7e2d6;padding:14px;margin:18px 0 6px;}
+.fig-title{display:block;font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px;margin:0 0 10px;}
+.fig-cap{font-size:12px;color:#6f675c;margin:4px 0 18px;line-height:1.7;}
+/* 差し引きの図（A − B = C） */
+.fig-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end;height:170px;}
+.fig-flow-col{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;}
+.fig-flow-val{font-weight:700;font-size:14px;margin-bottom:4px;}
+.fig-flow-bar{background:#b8912f;}
+.fig-flow-col.is-minus .fig-flow-bar{background:#c0392b;opacity:.75;}
+.fig-flow-col.is-result .fig-flow-bar{background:#26231f;}
+.fig-flow-name{font-size:11px;color:#6f675c;margin-top:6px;line-height:1.4;}
+/* 内訳の帯（合計100%） */
+.fig-stack{display:flex;height:22px;margin:0 0 10px;}
+.fig-stack span{display:block;height:100%;}
+.fig-legend{display:grid;grid-template-columns:12px 1fr auto;gap:4px 8px;align-items:center;font-size:13px;margin:0;}
+.fig-legend i{width:10px;height:10px;display:block;}
+.fig-legend b{font-weight:700;}
+.fig-c1{background:#26231f;}.fig-c2{background:#b8912f;}.fig-c3{background:#d8c9a3;}.fig-c4{background:#8a8172;}
+/* 比べる2枠 */
+.fig-compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 18px;}
+.fig-compare > div{background:#fff;border:1px solid #e7e2d6;padding:12px;line-height:1.6;}
+.fig-compare > div + div{background:#f3efe4;}
+.fig-compare small{display:block;font-size:11px;color:#8a6a1f;}
+.fig-compare > div + div small{color:#6f675c;}
+.fig-compare b{font-family:"Shippori Mincho",serif;font-weight:700;}
+/* 手順（番号つき） */
+ol.fig-steps{list-style:none;counter-reset:figstep;padding:0;margin:12px 0 18px;}
+ol.fig-steps > li{counter-increment:figstep;position:relative;padding:10px 0 10px 48px;min-height:36px;border-bottom:1px solid #e7e2d6;line-height:1.75;}
+ol.fig-steps > li::before{content:counter(figstep);position:absolute;left:0;top:10px;width:34px;height:34px;border-radius:50%;background:#26231f;color:#e8c56a;display:flex;align-items:center;justify-content:center;font-family:"Shippori Mincho",serif;font-weight:700;}
+ol.fig-steps > li strong{display:block;font-family:"Shippori Mincho",serif;}
+/* ==== figures-v1 ここまで ==== */
