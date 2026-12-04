@@ -12,6 +12,7 @@
   if (title && !document.querySelector('.r2-author')) {
     var a = document.createElement('a');
     a.className = 'r2-author';
+    a.setAttribute('data-cta-id', 'article_author_x');
     a.href = 'https://x.com/Taisha_ordinary';
     a.target = '_blank';
     a.rel = 'noopener';
