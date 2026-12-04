@@ -1,0 +1,89 @@
+/* ==== redesign-2a (2026-12-04) : 白と金・縦書きの和。ここから下は apply_redesign_2a.py が管理 ==== */
+:root{--r2-ink:#26231f;--r2-paper:#fbfaf7;--r2-muted:#6f675c;--r2-line:#e7e2d6;--r2-gold:#b8912f;--r2-gold-text:#8a6a1f;--r2-soft:#f3efe4;}
+body{background:var(--r2-paper);color:var(--r2-ink);}
+.banner{display:none;}
+/* ヘッダー */
+.site-head{position:sticky;top:0;z-index:100;background:var(--r2-paper);border-bottom:1px solid var(--r2-line);}
+.site-head-inner{max-width:1040px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.site-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--r2-ink);min-height:44px;}
+.site-brand img{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+.site-brand-text{display:flex;flex-direction:column;line-height:1.3;}
+.site-brand-name{font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;}
+.site-brand-sub{font-size:11px;color:var(--r2-muted);white-space:nowrap;}
+.site-head .global-nav{position:static;background:none;border:0;box-shadow:none;display:flex;align-items:center;gap:6px;}
+.site-head .site-store-link{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-size:14px;font-weight:700;color:var(--r2-gold-text);text-decoration:none;border:0;background:none;box-shadow:none;border-radius:0;}
+.site-head .site-store-link:hover{color:var(--r2-ink);transform:none;box-shadow:none;}
+.site-head .nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid #d8d0bd;background:#fff;color:var(--r2-ink);font-size:0;cursor:pointer;border-radius:0;}
+.site-head .global-nav-inner{display:none;position:absolute;left:0;right:0;top:100%;background:var(--r2-paper);border-bottom:1px solid var(--r2-line);padding:8px 16px 16px;flex-direction:column;gap:0;max-width:none;overflow:visible;}
+.site-head .global-nav.is-open .global-nav-inner{display:flex;}
+.site-head .global-nav-inner a{display:block;width:auto;padding:13px 4px;border:0;border-bottom:1px solid var(--r2-line);border-radius:0;background:none;box-shadow:none;font-size:15px;font-weight:500;text-align:left;justify-content:flex-start;transform:none;}
+.site-head .global-nav-inner a:hover{color:var(--r2-gold-text);transform:none;box-shadow:none;}
+/* 記事ページの余白（旧バナー分を詰める） */
+.article-header{padding-top:20px;}
+/* 見出しの書体と金の線 */
+.article-title,.post-list-title,.home-sec-title,.article-body h2{font-family:"Shippori Mincho",serif;}
+.article-body h2{border-bottom:1px solid var(--r2-gold);padding-bottom:6px;}
+/* 記事の書き手（store-bar.js が差し込む） */
+.r2-author{display:flex;align-items:center;gap:10px;margin:12px 0 4px;font-size:13px;color:var(--r2-ink);text-decoration:none;}
+.r2-author img{width:36px;height:36px;border-radius:50%;object-fit:cover;}
+.r2-author span{line-height:1.4;}
+.r2-author small{color:var(--r2-muted);font-size:12px;}
+/* 画面下の購入バー */
+.r2-bar{position:fixed;left:0;right:0;bottom:0;z-index:90;background:var(--r2-paper);border-top:1px solid var(--r2-gold);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s ease;}
+.r2-bar.is-shown{transform:none;}
+.r2-bar-text{font-size:13px;line-height:1.4;}
+.r2-bar-text b{font-family:"Shippori Mincho",serif;font-size:14px;}
+.r2-bar a{flex:none;background:var(--r2-ink);color:var(--r2-paper);text-decoration:none;padding:11px 18px;font-size:13px;font-weight:700;}
+.r2-bar a:hover{background:var(--r2-gold-text);}
+body.has-r2-bar{padding-bottom:72px;}
+@media (min-width:900px){.r2-bar{left:auto;right:24px;bottom:24px;max-width:420px;border:1px solid var(--r2-gold);}}
+@media (prefers-reduced-motion:reduce){.r2-bar{transition:none;}}
+/* トップの最初の画面 */
+.r2-hero{max-width:1040px;margin:0 auto;padding:20px 16px 8px;}
+.r2-hero-visual{display:grid;grid-template-columns:minmax(0,1fr) 1px auto;gap:16px;height:min(62vh,460px);}
+.r2-hero-visual img{width:100%;height:100%;object-fit:cover;display:block;}
+.r2-hero-line{background:var(--r2-gold);}
+.r2-hero h1{margin:0;writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-weight:700;font-size:clamp(28px,4.2vw,48px);line-height:1.55;letter-spacing:.1em;color:var(--r2-ink);}
+.r2-hero-lead{margin:20px 0 0;font-size:15px;line-height:2;max-width:640px;}
+.r2-profile{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--r2-line);padding:12px 14px;margin-top:16px;max-width:640px;box-sizing:border-box;}
+.r2-profile img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid var(--r2-gold);}
+.r2-profile-text{display:flex;flex-direction:column;line-height:1.4;flex:1;}
+.r2-profile-text b{font-family:"Shippori Mincho",serif;font-size:18px;}
+.r2-profile-text span{font-size:13px;color:var(--r2-muted);}
+.r2-follow{flex:none;background:var(--r2-ink);color:var(--r2-paper)!important;text-decoration:none;padding:11px 14px;font-size:13px;font-weight:700;}
+.r2-profile-note{font-size:12px;color:var(--r2-muted);margin:8px 0 0;max-width:640px;}
+/* トップの本と道具の棚・ストア */
+.r2-shelf{max-width:1040px;margin:32px auto 8px;padding:24px 16px;background:#fff;border-top:1px solid var(--r2-gold);border-bottom:1px solid var(--r2-gold);box-sizing:border-box;}
+.r2-shelf h2,.r2-store h1,.r2-store h2{font-family:"Shippori Mincho",serif;}
+.r2-shelf h2{margin:0 0 4px;font-size:20px;}
+.r2-shelf p{margin:0 0 8px;font-size:13px;color:var(--r2-muted);}
+.r2-item{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--r2-line);text-decoration:none;color:var(--r2-ink);}
+.r2-item img,.r2-item .r2-cover{width:64px;height:92px;object-fit:cover;background:#2f4a3a;}
+.r2-item-body{display:flex;flex-direction:column;gap:2px;line-height:1.55;min-width:0;}
+.r2-item,.r2-item *{white-space:normal;}
+.r2-item-name{overflow-wrap:anywhere;}
+.site-head .nav-toggle-bars{display:inline-flex;flex-direction:column;gap:4px;}
+.site-head .nav-toggle-bar{display:block;width:18px;height:2px;background:var(--r2-gold-text);transition:transform .2s ease,opacity .2s ease;}
+.site-head .global-nav.is-open .nav-toggle-bar:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.site-head .global-nav.is-open .nav-toggle-bar:nth-child(2){opacity:0;}
+.site-head .global-nav.is-open .nav-toggle-bar:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.r2-hero-visual{overflow:hidden;grid-template-rows:100%;}
+.r2-hero-visual img{height:100%!important;max-height:none;min-height:0;}
+.r2-item-where{font-size:11px;color:var(--r2-gold-text);}
+.r2-item-name{font-family:"Shippori Mincho",serif;font-weight:700;font-size:15px;}
+.r2-item-note{font-size:12px;color:var(--r2-muted);}
+.r2-item-foot{display:flex;justify-content:space-between;align-items:center;margin-top:2px;}
+.r2-item-foot span{font-size:12px;font-weight:700;color:var(--r2-gold-text);}
+.r2-more{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:var(--r2-gold-text);}
+.r2-store{max-width:720px;margin:0 auto;padding:20px 16px 40px;}
+.r2-store h1{font-size:26px;margin:0 0 6px;line-height:1.5;}
+.r2-store-lead{margin:0 0 16px;font-size:14px;color:#4d473e;}
+.r2-store-free{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--r2-soft);padding:14px 16px;margin:0 0 20px;font-size:14px;}
+.r2-store-free a{border:1px solid var(--r2-ink);color:var(--r2-ink);text-decoration:none;padding:9px 12px;white-space:nowrap;}
+.r2-store section{margin:0 0 24px;}
+.r2-store h2{font-size:19px;border-bottom:1px solid var(--r2-gold);padding-bottom:4px;margin:0 0 4px;}
+.r2-store .r2-item{background:#fff;border:1px solid var(--r2-line);padding:12px;margin-top:10px;}
+/* フッター */
+.site-footer{font-size:12px;color:var(--r2-muted);}
+@media (min-width:900px){.r2-hero-visual{height:560px;grid-template-columns:420px 1px 160px;justify-content:center;}.r2-hero-lead,.r2-profile,.r2-profile-note{margin-left:auto;margin-right:auto;}}
+/* ==== redesign-2a ここまで ==== */
