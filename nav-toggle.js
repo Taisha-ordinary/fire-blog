@@ -74,14 +74,27 @@
   // 「導線の各段階を分離して計測する（外部販売サイトへの遷移ゼロは売上ゼロより重大なシグナル）」という
   // 2026-07-24の出品方針に対応する、ファネル最初の1段目の計測。
   document.addEventListener('click', function (e) {
-    var el = e.target.closest ? e.target.closest('.product-cta-link, [data-cta-id]') : null;
+    var el = e.target.closest ? e.target.closest('a.product-cta-link, a[data-cta-id], a.r2-more[href="store.html"]') : null;
     if (!el) return;
+    var destination;
+    try {
+      destination = new URL(el.href, window.location.href);
+    } catch (_) {
+      return;
+    }
+    // Only internal store and product pages belong to this funnel step.
+    var blogRoot = new URL('./', window.location.href);
+    var productPaths = ['store.html', 'products.html', 'kindle-books.html']
+      .map(function (file) { return new URL(file, blogRoot).pathname; });
+    if (destination.origin !== window.location.origin ||
+        productPaths.indexOf(destination.pathname) === -1) return;
     if (el.hasAttribute('data-product-destination')) return; // 外部の販売サイトへ直接移るリンクは click_product_buy で数える
     if (el.closest('.x-sidebar-handle') || /^https:\/\/x\.com\//.test(el.getAttribute('href') || '')) return; // Xへのリンクは click_x_profile
     window.dataLayer = window.dataLayer || [];
     dataLayer.push({
       event: 'click_product_cta',
-      click_location: el.id || el.getAttribute('data-cta-id') || 'product_cta_link',
+      click_location: el.id || el.getAttribute('data-cta-id') ||
+        (el.classList.contains('r2-more') ? 'home_store_view_all' : 'product_cta_link'),
       page_path: location.pathname
     });
   });
