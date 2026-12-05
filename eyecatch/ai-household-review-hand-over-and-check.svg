@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img" aria-label="家計の表をルーペで検算するイラスト"><title>家計の表をルーペで検算するイラスト</title><rect width="132" height="100" fill="#fbfaf7"/>
+<rect x="18" y="14" width="76" height="70" rx="4" fill="#fbfaf7" stroke="#b8912f" stroke-width="2"/>
+<line x1="18" y1="30" x2="94" y2="30" stroke="#8f6f22" stroke-width="2"/>
+<line x1="56" y1="30" x2="56" y2="84" stroke="#e7d6a6" stroke-width="1.6"/>
+<line x1="26" y1="44" x2="86" y2="44" stroke="#e7e5df" stroke-width="1.5"/>
+<line x1="26" y1="58" x2="86" y2="58" stroke="#e7e5df" stroke-width="1.5"/>
+<line x1="26" y1="72" x2="86" y2="72" stroke="#e7e5df" stroke-width="1.5"/>
+<rect x="24" y="19" width="26" height="6" rx="2" fill="#e7d6a6"/>
+<rect x="62" y="37" width="20" height="4" rx="2" fill="#b8912f"/>
+<rect x="62" y="51" width="14" height="4" rx="2" fill="#b8912f"/>
+<rect x="62" y="65" width="24" height="4" rx="2" fill="#b8912f"/>
+<circle cx="98" cy="62" r="18" fill="#e7d6a6" fill-opacity="0.55" stroke="#8f6f22" stroke-width="3"/>
+<line x1="111" y1="75" x2="123" y2="89" stroke="#8f6f22" stroke-width="5" stroke-linecap="round"/>
+<path d="M89 62 L96 69 L108 54" fill="none" stroke="#8f6f22" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
