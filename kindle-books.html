@@ -131,22 +131,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="kb-pick-note">2冊目は移住の手続きの手順を扱っていません。手続きの順序は1冊目で扱っています。</p>
       </div>
 
-      <!-- kindle-free-campaign-book1 -->
-      <aside class="kb-buy kb-free-campaign" aria-label="1冊目の無料キャンペーン">
-        <a class="sim-article-cta affiliate-article-cta product-cta" href="https://www.amazon.co.jp/dp/B0HRVPTJQ4?tag=taisha-22" target="_blank" rel="sponsored noopener"
-           data-cta-id="kindle_page_amazon_kdp1_free_campaign" data-asp-name="amazon" data-program-category="amazon_associates" data-cta-location="kindle_free_campaign_book1">
-          <span class="product-cta-media" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M14 14 Q23 10 32 14 L32 50 Q23 46 14 50 Z" fill="#fbfaf7" stroke="#b8912f" stroke-width="2.2" stroke-linejoin="round"/><path d="M50 14 Q41 10 32 14 L32 50 Q41 46 50 50 Z" fill="#e7d6a6" stroke="#b8912f" stroke-width="2.2" stroke-linejoin="round"/><line x1="32" y1="14" x2="32" y2="50" stroke="#8f6f22" stroke-width="1.6"/><line x1="18" y1="22" x2="27" y2="20" stroke="#e7e5df" stroke-width="1.4"/><line x1="18" y1="28" x2="27" y2="26" stroke="#e7e5df" stroke-width="1.4"/></svg></span>
-          <span class="product-cta-body">
-            <p class="sim-article-cta-label">PR（広告を含みます）</p>
-            <p class="sim-article-cta-title">12月5日（土）17時〜12月7日（月）16時59分（日本時間）は、1冊目『地方移住 手続きの全順序』（Kindle版）を無料で読めます</p>
-            <p class="sim-article-cta-desc">期間外は通常価格、またはKindle Unlimitedで読めます。購入の前に、Amazonの商品ページで価格が0円になっていることをご確認ください。</p>
-            <span class="product-cta-foot"><span class="kb-amazon-chip">Amazonで見る ›</span></span>
-          </span>
-        </a>
-        <p>※Amazonのアソシエイトとして、当ブログは適格販売により収入を得ています。</p>
-      </aside>
-      <!-- /kindle-free-campaign-book1 -->
-
       <section class="kb-book" id="book-01" aria-labelledby="kb-book-01-title">
         <div class="kb-book-head">
           <img class="kb-cover" src="books/kindle-book-01-cover.jpg" alt="『地方移住 手続きの全順序』の表紙" width="400" height="640" loading="lazy" decoding="async">
@@ -362,7 +346,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <script>
   /* kindle-books.html は related-posts.js を読み込まないため、Amazonリンクの affiliate_click をここで送る（パラメータは related-posts.js と同じ＋click_location） */
   (function () {
-    var links = document.querySelectorAll('a.affiliate-article-cta[data-cta-location^="kindle_page_"], a.affiliate-article-cta[data-cta-location="kindle_free_campaign_book1"]');
+    var links = document.querySelectorAll('a.affiliate-article-cta[data-cta-location^="kindle_page_"]');
     Array.prototype.forEach.call(links, function (a) {
       a.addEventListener('click', function () {
         window.dataLayer = window.dataLayer || [];
