@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img" aria-label="寄附の書類を数えて、足りない1枚に質問の印がつく図"><title>寄附の書類を数えて、足りない1枚に質問の印がつく図</title><rect width="132" height="100" fill="#fbfaf7"/>
+<rect x="14" y="30" width="38" height="52" rx="3" fill="#e7d6a6" stroke="#b8912f" stroke-width="2"/>
+<rect x="24" y="22" width="38" height="52" rx="3" fill="#fbfaf7" stroke="#b8912f" stroke-width="2"/>
+<line x1="31" y1="34" x2="55" y2="34" stroke="#8f6f22" stroke-width="2.4"/>
+<line x1="31" y1="44" x2="55" y2="44" stroke="#e7e5df" stroke-width="3"/>
+<line x1="31" y1="54" x2="55" y2="54" stroke="#e7e5df" stroke-width="3"/>
+<line x1="31" y1="64" x2="46" y2="64" stroke="#e7e5df" stroke-width="3"/>
+<rect x="70" y="48" width="26" height="34" rx="3" fill="none" stroke="#b8912f" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M82 12 h34 a6 6 0 0 1 6 6 v18 a6 6 0 0 1 -6 6 h-20 l-10 9 l2 -9 h-6 a6 6 0 0 1 -6 -6 v-18 a6 6 0 0 1 6 -6 z" fill="#e7d6a6" stroke="#8f6f22" stroke-width="2" stroke-linejoin="round"/>
+<path d="M93 23 a6 6 0 1 1 8 5.5 c-2 1 -2 2 -2 4" fill="none" stroke="#8f6f22" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="99" cy="37" r="1.8" fill="#8f6f22"/></svg>
