@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img" aria-label="玄関の扉、車、氷の3つの場面を並べた札の図"><title>玄関の扉、車、氷の3つの場面を並べた札の図</title><rect width="132" height="100" fill="#fbfaf7"/>
+<g fill="#fbfaf7" stroke="#e7e5df" stroke-width="2"><rect x="8" y="22" width="36" height="52" rx="5"/><rect x="48" y="22" width="36" height="52" rx="5"/><rect x="88" y="22" width="36" height="52" rx="5"/></g>
+<rect x="17" y="34" width="18" height="30" rx="1" fill="#e7d6a6" stroke="#b8912f" stroke-width="2"/><circle cx="31" cy="50" r="1.8" fill="#8f6f22"/>
+<path d="M53 56 v-7 l6 -10 h14 l6 10 v7 z" fill="#e7d6a6" stroke="#b8912f" stroke-width="2" stroke-linejoin="round"/><circle cx="59" cy="58" r="3.6" fill="#8f6f22"/><circle cx="73" cy="58" r="3.6" fill="#8f6f22"/>
+<path d="M106 32 L118 48 L106 64 L94 48 Z" fill="#e7d6a6" stroke="#b8912f" stroke-width="2" stroke-linejoin="round"/><path d="M106 32 L106 64 M94 48 H118" stroke="#8f6f22" stroke-width="1.4"/>
+<line x1="12" y1="86" x2="120" y2="86" stroke="#b8912f" stroke-width="2" stroke-linecap="round"/>
+</svg>
