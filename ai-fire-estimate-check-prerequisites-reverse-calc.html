@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" as="image" href="banner.jpg" fetchpriority="high">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html">
+<title>FIREの必要資産をAIで試算するとき、答えより先に確かめること | FIRE Notes</title>
+<meta name="description" content="FIREに必要な資産額をAIに試算させると、同じ生活費でも答えが変わる。税や年金、仕事の収入の前提をそろえ、年額への逆算と条件を変えた比較で確かめる方法を整理する。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FIRE Notes">
+<meta property="og:title" content="FIREの必要資産をAIで試算するとき、答えより先に確かめること">
+<meta property="og:description" content="FIREに必要な資産額をAIに試算させると、同じ生活費でも答えが変わる。税や年金、仕事の収入の前提をそろえ、年額への逆算と条件を変えた比較で確かめる方法を整理する。">
+<meta property="og:url" content="https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html">
+<meta property="og:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Taisha_ordinary">
+<meta name="twitter:title" content="FIREの必要資産をAIで試算するとき、答えより先に確かめること">
+<meta name="twitter:description" content="FIREに必要な資産額をAIに試算させると、同じ生活費でも答えが変わる。税や年金、仕事の収入の前提をそろえ、年額への逆算と条件を変えた比較で確かめる方法を整理する。">
+<meta name="twitter:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "FIREの必要資産をAIで試算するとき、答えより先に確かめること",
+  "description": "FIREに必要な資産額をAIに試算させると、同じ生活費でも答えが変わる。税や年金、仕事の収入の前提をそろえ、年額への逆算と条件を変えた比較で確かめる方法を整理する。",
+  "image": "https://taisha-ordinary.github.io/fire-blog/banner.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Taisha_ordinary"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FIRE Notes",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://taisha-ordinary.github.io/fire-blog/avatar.png"
+    }
+  },
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "AIに同じ生活費を入れても、必要資産の答えが変わるのはなぜ？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "資産以外の収入をいつまで数えるか、税や社会保険料をどちらに入れるか、引出率をどう仮定するかが違うと答えが変わります。金額を比べる前に前提をそろえます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FIREの必要資産はどう検算する？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "仮の必要資産に仮の引出率を掛け、資産以外から入る年間手取りを足して、元の年間支出に戻るかを確かめます。計算が合うことは、将来も同じように暮らせるという保証ではありません。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://taisha-ordinary.github.io/fire-blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "仕事・ブログ運営",
+      "item": "https://taisha-ordinary.github.io/fire-blog/complete-guide.html#cat-work"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "FIREの必要資産をAIで試算するとき、答えより先に確かめること"
+    }
+  ]
+}
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KVWHJLPW');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVWHJLPW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="site-head"><div class="site-head-inner">
+<a class="site-brand" href="index.html"><img src="avatar.png" alt="" width="40" height="40"><span class="site-brand-text"><span class="site-brand-name">Taisha</span><span class="site-brand-sub">金沢の暮らしとお金の記録</span></span></a>
+<nav class="global-nav" aria-label="サイトナビ">
+<a class="site-store-link" data-cta-id="header_store_link" href="store.html">ストア</a>
+<button type="button" class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalNavInner">
+<span class="nav-toggle-bars"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+メニュー
+</button>
+<div class="global-nav-inner" id="globalNavInner">
+<a href="index.html">ホーム</a>
+<a href="complete-guide.html#cat-relocation">移住</a>
+<a href="complete-guide.html#cat-money">お金・FIRE</a>
+<a href="complete-guide.html#cat-work">仕事・ブログ運営</a>
+<a href="complete-guide.html#cat-kanazawa">金沢の暮らし</a>
+<a href="fire-simulator.html">無料のFIREシミュレーター</a>
+<a href="store.html" data-cta-id="menu_store_link">ストア（本と道具）</a>
+<a href="profile.html">プロフィール</a>
+<a href="https://x.com/Taisha_ordinary" target="_blank" rel="noopener" class="x-sidebar-handle" data-cta-id="menu_x_follow">Xでフォロー（@Taisha_ordinary）</a>
+</div>
+</nav>
+</div></header>
+<script src="nav-toggle.js" defer></script>
+<div class="wrap">
+
+  <article>
+    <header class="article-header">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="complete-guide.html#cat-work">仕事・ブログ運営</a></li>
+          <li><span aria-current="page">FIREの必要資産をAIで試算するとき、答えより先に確かめること</span></li>
+        </ol>
+      </nav>
+      <div class="post-meta">2026.12.13 — 仕事・ブログ運営</div>
+      <h1 class="article-title">FIREの必要資産をAIで試算するとき、答えより先に確かめること</h1>
+
+      <div class="article-tags"><a class="tag-pill" href="index.html?tag=資産形成">#資産形成</a><a class="tag-pill" href="index.html?tag=取り崩し">#取り崩し</a><a class="tag-pill" href="index.html?tag=AI活用">#AI活用</a></div>
+    </header>
+
+    <div class="article-body">
+<section class="article-summary" aria-label="この記事の結論"><p class="article-summary-title">結論：FIRE試算は、答えより先に前提を比べる</p><p>生活費と資産以外の収入を年額にそろえ、AIの答えを元の年間支出に逆算する。計算が合うことと、その計画が将来も成り立つことは別です。</p><a class="sim-article-cta-btn" href="fire-simulator.html" data-cta-location="article_summary">試算ツールを開く ›</a></section>
+<nav class="article-toc" aria-label="目次"><p class="article-toc-title">目次</p><ol><li><a href="#h2-1">AIに渡す数字は、同じ年の年額にそろえる</a></li><li><a href="#h2-2">計算結果は生活費に戻してみる</a></li><li><a href="#h2-3">AIに渡す依頼文</a></li><li><a href="#h2-4">検算で分かること、分からないこと</a></li><li><a href="#faq">よくある質問</a></li></ol></nav>
+<p>AIにFIREの必要資産額を聞くと、答えが少し違うだけでも、どちらを信じればいいか迷う。そんなときは金額の大小より、「何を生活費に入れ、何を収入として引いたか」を先に見る。たとえば、仕事を完全に辞める場合と、仕事を少し続ける場合は別の試算だ。どちらかの答えが間違いとは限らない。</p>
+<h2 id="h2-1">AIに渡す数字は、同じ年の年額にそろえる</h2>
+<ul>
+<li><strong>支出</strong>：月々の生活費だけでなく、年払いの費用も見直す。税・社会保険料を支出に入れるのか、収入を手取りで置くのかを決め、二重に引かない。</li>
+<li><strong>資産以外から入る収入</strong>：仕事の手取りや年金などを、受け取れる期間とセットで書く。副業はまだ売上が立っていなければ、ある場合とない場合を別々に見る。</li>
+<li><strong>取り崩しの前提</strong>：率は自分が置いた仮定として明示する。年金が始まる前後など、収支が変わる時期は分ける。今の金額と将来の物価を反映した金額は混ぜない。</li>
+</ul>
+<h2 id="h2-2">計算結果は生活費に戻してみる</h2>
+<p>まず「年間支出 − 資産以外から入る年間手取り」の不足分を出す。年間の不足分を一定の仮の引出率でまかなう単純モデルなら、「不足分 ÷ 仮の引出率」が必要資産の概算になる。逆に、「必要資産 × 仮の引出率 ＋ 資産以外の年間手取り」で元の年間支出に戻るか確かめる。不足がない期間は、その期間のこの式では取り崩しが不要という意味で、必要資産が将来にわたってゼロという意味ではない。</p>
+<p>次にAIが書いた前提を元のメモと並べ、手取りが額面になっていないか、年金を受給前から足していないかを確認する。最後に、たとえば仕事の収入だけを外す。ほかが同じなら、不足分をまかなう必要資産は減らない。逆に動いたら、どの入力や式が変わったのかを聞く。</p>
+<h2 id="h2-3">AIに渡す依頼文</h2>
+<blockquote><p>私が指定した前提だけで、年額をそろえて試算してください。使った支出、資産以外の手取り、引出率の仮定、計算式を先に書いてください。分からない条件は推測せず、不足として表示してください。最後に必要資産から年間支出を逆算し、仕事からの収入だけを外した場合との差を説明してください。年金の開始前後は別々に示し、運用成績や生活の継続を保証しないでください。</p></blockquote>
+<h2 id="h2-4">検算で分かること、分からないこと</h2>
+<p>元の生活費に戻れば、計算はその前提と整合している。ただし、相場や物価が変わっても暮らせる、という意味ではない。仕事を辞めるかの判断なら、収入が途切れた場合や、大きな支出が続く場合も別に考える。計算が合ったところで話を終わらせず、「どの前提が外れると結論を見直すか」を手元に残しておくと役に立つ。</p>
+<p><strong>次に試すこと：</strong> <a href="fire-simulator.html">無料のFIRE試算</a>で生活費を入れ、支出の前提を変えるとFIREまでの年数がどう変わるかを比べる。上の単純モデルと同じ答えを出すことが目的ではない。</p>
+<h2 id="faq">よくある質問</h2>
+<h3>Q. AIに同じ生活費を入れても、必要資産の答えが変わるのはなぜ？</h3><p>A. 資産以外の収入をいつまで数えるか、税や社会保険料をどちらに入れるか、引出率をどう仮定するかが違うと答えが変わります。金額を比べる前に前提をそろえます。</p>
+<h3>Q. FIREの必要資産はどう検算する？</h3><p>A. 仮の必要資産に仮の引出率を掛け、資産以外から入る年間手取りを足して、元の年間支出に戻るかを確かめます。計算が合うことは、将来も同じように暮らせるという保証ではありません。</p>
+    </div>
+
+  </article>
+
+  <aside class="article-end-cta">
+    <a class="sim-article-cta sim-article-cta-bottom" href="fire-simulator.html" data-cta-location="article_bottom">
+      <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+      <p class="sim-article-cta-title">支出の条件を変えて比べてみる</p>
+      <p class="sim-article-cta-desc">家賃・生活費・教育費を入力すると、いまの場所に住み続けた場合と地方移住した場合で、FIRE到達年数がどれだけ変わるかを無料で比較できます。</p>
+      <span class="sim-article-cta-btn">無料で試算する ›</span>
+    </a>
+  </aside>
+
+  <div class="post-extras">
+    <div id="related-posts" class="related-posts"></div>
+    <div id="profile-cta" class="profile-cta-card"></div>
+  </div>
+
+  <nav class="article-nav">
+    <a class="nav-prev" href="kanazawa-snow-shoveling-tools-three-places.html">&larr; 【金沢暮らし】金沢の雪かき道具は何を買う？玄関・車の周り・凍った朝の3場面で選ぶ</a>
+  </nav>
+  <footer class="site-footer">
+      © Taisha ／ <a href="store.html" class="product-cta-link" id="footer_products_link">ストア</a> ／ <a href="profile.html">プロフィール</a> ／ <a href="privacy-policy.html">プライバシーポリシー</a> ／ <a href="tokushoho.html">特定商取引法に基づく表記</a>
+    </footer>
+
+</div>
+<script src="related-posts.js"></script>
+<script src="store-bar.js" defer></script>
+</body>
+</html>

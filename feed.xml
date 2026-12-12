@@ -6,7 +6,15 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 09 Dec 2026 18:12:21 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 08:29:07 +0900</lastBuildDate>
+  <item>
+    <title>FIREの必要資産をAIで試算するとき、答えより先に確かめること</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html</guid>
+    <pubDate>Sun, 13 Dec 2026 08:29:07 +0900</pubDate>
+    <category>仕事・ブログ運営</category>
+    <description>FIREに必要な資産額をAIに試算させると、同じ生活費でも答えが変わる。税や年金、仕事の収入の前提をそろえ、年額への逆算と条件を変えた比較で確かめる方法を整理する。</description>
+  </item>
   <item>
     <title>【金沢暮らし】金沢の雪かき道具は何を買う？玄関・車の周り・凍った朝の3場面で選ぶ</title>
     <link>https://taisha-ordinary.github.io/fire-blog/kanazawa-snow-shoveling-tools-three-places.html</link>
