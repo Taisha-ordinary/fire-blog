@@ -6,12 +6,20 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Sun, 13 Dec 2026 08:29:07 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 18:11:38 +0900</lastBuildDate>
+  <item>
+    <title>金沢の固定費見直し、サブスクはAIでカード明細13か月分から拾う｜年払いの落とし穴</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/ai-card-statement-subscription-check.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-card-statement-subscription-check.html</guid>
+    <pubDate>Mon, 14 Dec 2026 21:00:00 +0900</pubDate>
+    <category>仕事・ブログ運営</category>
+    <description>明細は利用日・利用先・金額の3列に絞って13か月分。AIには定期の支払いの候補を挙げさせ、年払い、店名で分からない行、解約できたかは自分の手で確かめる。</description>
+  </item>
   <item>
     <title>FIREの必要資産をAIで試算するとき、答えより先に確かめること</title>
     <link>https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html</link>
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-fire-estimate-check-prerequisites-reverse-calc.html</guid>
-    <pubDate>Sun, 13 Dec 2026 08:29:07 +0900</pubDate>
+    <pubDate>Sun, 13 Dec 2026 21:00:00 +0900</pubDate>
     <category>仕事・ブログ運営</category>
     <description>FIREに必要な資産額をAIに試算させると、同じ生活費でも答えが変わる。税や年金、仕事の収入の前提をそろえ、年額への逆算と条件を変えた比較で確かめる方法を整理する。</description>
   </item>
