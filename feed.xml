@@ -6,7 +6,15 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 14 Dec 2026 18:11:38 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 18:12:56 +0900</lastBuildDate>
+  <item>
+    <title>金沢の特別費はAIで12か月の支払いカレンダーに｜自動車税と車検の月を先に見る</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/ai-annual-irregular-expense-calendar.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-annual-irregular-expense-calendar.html</guid>
+    <pubDate>Tue, 15 Dec 2026 21:00:00 +0900</pubDate>
+    <category>仕事・ブログ運営</category>
+    <description>車の維持費は年24万円でも、払う月は偏る。項目名・月・金額の3つをAIに渡して12か月の表にし、自動車税と車検は通知書と車検の記録で確かめる。</description>
+  </item>
   <item>
     <title>金沢の固定費見直し、サブスクはAIでカード明細13か月分から拾う｜年払いの落とし穴</title>
     <link>https://taisha-ordinary.github.io/fire-blog/ai-card-statement-subscription-check.html</link>
