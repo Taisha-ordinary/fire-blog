@@ -6,7 +6,15 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 16 Dec 2026 18:10:29 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 18:10:18 +0900</lastBuildDate>
+  <item>
+    <title>保険証券をAIに渡す前に消す情報と、渡す5項目｜重なりを探す表の作り方</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/ai-insurance-policy-summary-what-to-hand-over.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-insurance-policy-summary-what-to-hand-over.html</guid>
+    <pubDate>Sat, 19 Dec 2026 21:00:00 +0900</pubDate>
+    <category>仕事・ブログ運営</category>
+    <description>証券の画像は渡さず、種類・保障・月額・期間・更新の5項目だけを表にしてAIに重なりを探させる。解約の判断は任せず、約款と窓口、公的保障の公式ページで確かめる。</description>
+  </item>
   <item>
     <title>【移住手続き】金沢へ車を移す手続き、車庫証明2,300円と車検証の住所変更15日以内の進め方</title>
     <link>https://taisha-ordinary.github.io/fire-blog/kanazawa-relocation-car-address-change-garage-certificate.html</link>
