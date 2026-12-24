@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" as="image" href="banner.jpg" fetchpriority="high">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="canonical" href="https://taisha-ordinary.github.io/fire-blog/ai-bank-card-statement-double-count-check.html">
+<title>金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行 | FIRE Notes</title>
+<meta name="description" content="銀行とカードの明細をそのまま足すと支出はふくらむ。架空の見本では228,000円が120,000円に。AIに分けさせる5種類の行と検算の手順。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FIRE Notes">
+<meta property="og:title" content="金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行">
+<meta property="og:description" content="銀行とカードの明細をそのまま足すと支出はふくらむ。架空の見本では228,000円が120,000円に。AIに分けさせる5種類の行と検算の手順。">
+<meta property="og:url" content="https://taisha-ordinary.github.io/fire-blog/ai-bank-card-statement-double-count-check.html">
+<meta property="og:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Taisha_ordinary">
+<meta name="twitter:title" content="金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行">
+<meta name="twitter:description" content="銀行とカードの明細をそのまま足すと支出はふくらむ。架空の見本では228,000円が120,000円に。AIに分けさせる5種類の行と検算の手順。">
+<meta name="twitter:image" content="https://taisha-ordinary.github.io/fire-blog/banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行",
+  "description": "銀行とカードの明細をそのまま足すと支出はふくらむ。架空の見本では228,000円が120,000円に。AIに分けさせる5種類の行と検算の手順。",
+  "image": "https://taisha-ordinary.github.io/fire-blog/banner.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Taisha_ordinary"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FIRE Notes",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://taisha-ordinary.github.io/fire-blog/avatar.png"
+    }
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://taisha-ordinary.github.io/fire-blog/ai-bank-card-statement-double-count-check.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "カードの引き落としは支出に入れますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "カードの利用明細を1行ずつ数えるなら、銀行口座からの引き落としの行は入れない。同じ買い物を2回数えることになる。利用明細が手に入らないカードがある場合は、引き落としの行を1回だけ数え、内訳は不明と書く。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ATMで引き出した現金はどう数えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "レシートなどで使い道が分かる分を支出に数え、引き出しの行は数えない。記録がまったくない場合は、引き出した額を「現金の不明分」として1回だけ数える。AIに使い道を推測させない。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AIが出した合計は、そのまま使ってよいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "そのまま使わない。AIには行の分類を頼み、合計は表計算ソフトで自分で足す。渡した行数と返ってきた行数、分類ごとの合計を足した額が全体と合うかを確かめる。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://taisha-ordinary.github.io/fire-blog/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "仕事・ブログ運営",
+      "item": "https://taisha-ordinary.github.io/fire-blog/complete-guide.html#cat-work"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行"
+    }
+  ]
+}
+</script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KVWHJLPW');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KVWHJLPW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="site-head"><div class="site-head-inner">
+<a class="site-brand" href="index.html"><img src="avatar.png" alt="" width="40" height="40"><span class="site-brand-text"><span class="site-brand-name">Taisha</span><span class="site-brand-sub">金沢の暮らしとお金の記録</span></span></a>
+<nav class="global-nav" aria-label="サイトナビ">
+<a class="site-store-link" data-cta-id="header_store_link" href="store.html">ストア</a>
+<button type="button" class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalNavInner">
+<span class="nav-toggle-bars"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></span>
+メニュー
+</button>
+<div class="global-nav-inner" id="globalNavInner">
+<a href="index.html">ホーム</a>
+<a href="complete-guide.html#cat-relocation">移住</a>
+<a href="complete-guide.html#cat-money">お金・FIRE</a>
+<a href="complete-guide.html#cat-work">仕事・ブログ運営</a>
+<a href="complete-guide.html#cat-kanazawa">金沢の暮らし</a>
+<a href="fire-simulator.html">無料のFIREシミュレーター</a>
+<a href="store.html" data-cta-id="menu_store_link">ストア（本と道具）</a>
+<a href="profile.html">プロフィール</a>
+<a href="https://x.com/Taisha_ordinary" target="_blank" rel="noopener" class="x-sidebar-handle" data-cta-id="menu_x_follow">Xでフォロー（@Taisha_ordinary）</a>
+</div>
+</nav>
+</div></header>
+<script src="nav-toggle.js" defer></script>
+<div class="wrap">
+
+  <article>
+    <header class="article-header">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="complete-guide.html#cat-work">仕事・ブログ運営</a></li>
+          <li><span aria-current="page">金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行</span></li>
+        </ol>
+      </nav>
+      <div class="post-meta">2026.12.24 — 仕事・ブログ運営</div>
+      <h1 class="article-title">金沢の家計簿をAIで作る｜銀行とカードの明細で支出がふくらむ5種類の行</h1>
+
+      <div class="article-tags"><a class="tag-pill" href="index.html?tag=家計管理">#家計管理</a><a class="tag-pill" href="index.html?tag=固定費">#固定費</a><a class="tag-pill" href="index.html?tag=AI活用">#AI活用</a></div>
+    </header>
+
+    <div class="article-body">
+      <section class="article-summary" aria-label="この記事の結論">
+        <p class="article-summary-title">結論：銀行とカードの明細を合わせるときは、AIに費目を決めさせる前に「支出に足さない行」を分けさせる。合計は自分で足し直す</p>
+        <ol>
+          <li>足さないのは、カード代金の引き落とし、自分の口座間の振替、現金の引き出し、電子マネーへのチャージ</li>
+          <li>返品や取消の返金は、収入にせず支出から引く</li>
+          <li>引き出しやチャージは、使った側の記録がある場合にそちらを数える</li>
+          <li>AIには分類と理由を出させ、合計は表計算ソフトで足す</li>
+        </ol>
+      </section>
+
+      <div class="fig-summary" data-fig="summary" role="group" aria-label="ひと目でわかる、架空の見本の支出合計">
+        <span class="fig-summary-label">ひと目でわかる</span>
+        <div class="fig-eq">
+          <span class="fig-eq-item"><small>単純に足した額</small><b>228,000円</b></span>
+          <span class="fig-eq-op" aria-hidden="true">−</span>
+          <span class="fig-eq-item"><small>外す・引く額</small><b>108,000円</b></span>
+          <span class="fig-eq-op" aria-hidden="true">＝</span>
+          <span class="fig-eq-item is-answer"><small>支出の合計</small><b>120,000円</b></span>
+        </div>
+        <p class="fig-summary-note">説明のために作った架空の明細の計算。実際の家計の数字ではない。</p>
+      </div>
+      <p class="fig-cap">108,000円は、引き落とし45,000円、振替30,000円、引き出し20,000円、チャージ10,000円、返金3,000円の合計</p>
+
+      <nav class="article-toc" aria-label="目次">
+        <p class="article-toc-title">目次</p>
+        <ol>
+          <li><a href="#h2-1">金沢の固定費を見る前に、支出の合計がふくらんでいないか確かめる</a></li>
+          <li><a href="#h2-2">支出にそのまま足さない5種類の行</a></li>
+          <li><a href="#h2-3">架空の見本13行で計算すると、228,000円が120,000円になる</a></li>
+          <li><a href="#h2-4">AIに渡す前に、明細から消す列</a></li>
+          <li><a href="#h2-5">AIへの頼み方と、分類の5手順</a></li>
+          <li><a href="#h2-6">合計は行数・内訳・残高の3か所で確かめる</a></li>
+          <li><a href="#h2-7">やってみた結果と、この方法が向く人</a></li>
+          <li><a href="#h2-8">よくある質問</a></li>
+        </ol>
+      </nav>
+
+      <p>
+        銀行の入出金とカードの利用明細を1つの表にまとめて、AIに「今月の支出はいくら」と聞く。返ってきた合計が思ったより大きいときは、使いすぎを疑う前に、表の作り方を疑ったほうがいい。同じお金が、口座から出るときとカードで使ったときの2回、数えられていることがある。
+      </p>
+      <p>
+        この記事は、自分の明細をAIに分類させた体験の報告ではない。東京から金沢に移って3年の自分が、家計の数字をAIで整理するときの手順として組み立てた提案だ。金額の例はすべて架空にした。
+      </p>
+
+      <a class="sim-article-cta" href="fire-simulator.html">
+        <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+        <p class="sim-article-cta-title">整理した支出で、FIREまでの年数を見直す</p>
+        <p class="sim-article-cta-desc">家賃・生活費・教育費を入力すると、地方移住した場合のFIRE到達年数を無料で比較できます。</p>
+        <span class="sim-article-cta-btn">支出を入力して比べる ›</span>
+      </a>
+
+      <h2 id="h2-1">金沢の固定費を見る前に、支出の合計がふくらんでいないか確かめる</h2>
+      <p>
+        固定費の見直しは、毎月いくら出ているかを知るところから始まる。出発点の合計がふくらんでいると、削る対象を取り違える。実際には払っていない額を削ろうとしても、家計は何も変わらない。
+      </p>
+      <p>
+        ずれは先の試算にも響く。仮の話として、毎月の支出を3万円多く数えると、年では36万円の差になる。引出率を4%と置く単純な逆算では、FIREに必要な資産が900万円多く出る。3万円も4%も説明のための仮定で、税や年金を入れた計算ではない。試算の前提の確かめ方は<a href="ai-fire-estimate-check-prerequisites-reverse-calc.html">FIREの必要資産をAIで試算する前に確かめることの記事</a>にまとめた。
+      </p>
+      <p>
+        このブログの別の記事との役割も分けておく。<a href="ai-card-statement-subscription-check.html">カード明細からサブスクを拾う記事</a>は定期の支払いを見つける話、この記事は銀行とカードを合わせた支出の合計を正しく作る話だ。
+      </p>
+
+      <h2 id="h2-2">支出にそのまま足さない5種類の行</h2>
+      <p>
+        足し方を間違えやすい行は、大きく5つに分けられる。共通するのは、お金の置き場所が変わっただけの行と、別の明細にも同じ支払いが載る行があることだ。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" style="min-width:0" aria-label="支出にそのまま足さない5種類の行と、扱い方">
+          <thead>
+            <tr><th scope="col">行の種類</th><th scope="col">扱い方</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>カード代金の引き落とし</td><td>足さない（利用明細の側を数える）</td></tr>
+            <tr><td>自分の口座間の振替</td><td>足さない</td></tr>
+            <tr><td>現金の引き出し</td><td>使った記録があれば足さない</td></tr>
+            <tr><td>電子マネーへのチャージ</td><td>利用履歴があれば足さない</td></tr>
+            <tr><td>返品・取消の返金</td><td>支出から引く</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>カード代金の引き落とし</h3>
+      <p>
+        カードの利用明細には、店ごとの支払いが1行ずつ載る。月末や翌月になると、その合計が銀行口座から引き落とされる。両方を足せば、同じ買い物が2回入る。数える側は、中身が分かる利用明細にする。
+      </p>
+      <p>
+        このとき、数える月は利用日でそろえる。今月の引き落とし額は前の月の利用分であることが多いので、今月のカード利用の合計と一致しなくても、間違いとは限らない。
+      </p>
+      <h3>自分の口座間の振替</h3>
+      <p>
+        生活費の口座へ移す、貯蓄用の口座へ移す、といった振替は、片方の明細では出金に見える。お金は自分の手元に残っているので、支出ではない。AIには相手先の口座が自分のものか判断する材料がないことがある。渡す前に「振替」と書き換えておくと迷わない。
+      </p>
+      <h3>現金の引き出しと、電子マネーへのチャージ</h3>
+      <p>
+        引き出しもチャージも、使う前の準備だ。現金のレシートや電子マネーの利用履歴があるなら、そちらを支出に数え、引き出しとチャージの行は外す。記録が何もないなら、引き出しやチャージの額を1回だけ数え、中身は「不明」と書く。どちらの数え方にするかを決めて、混ぜないことが肝心になる。
+      </p>
+      <h3>返品や取消の返金</h3>
+      <p>
+        返金は、カードの明細ではマイナスの行、銀行では入金の行として出ることがある。入金だからと収入に入れると、支出も収入もふくらむ。元の買い物と同じ費目から引く。
+      </p>
+
+      <h2 id="h2-3">架空の見本13行で計算すると、228,000円が120,000円になる</h2>
+      <p>
+        次の表は、考え方を示すために作った架空の1か月分だ。口座の行、カードの行、電子マネーの利用履歴と現金のレシートをまとめた行を並べた。
+      </p>
+      <div class="product-compare-wrap">
+        <table class="product-compare-table" style="min-width:0" aria-label="架空の1か月分の明細と区分">
+          <thead>
+            <tr><th scope="col">明細と行</th><th scope="col">金額</th><th scope="col">区分</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>口座：家賃の振込</td><td>60,000円</td><td>支出</td></tr>
+            <tr><td>口座：カード代金の引き落とし</td><td>45,000円</td><td>外す</td></tr>
+            <tr><td>口座：自分の別口座へ振替</td><td>30,000円</td><td>外す</td></tr>
+            <tr><td>口座：ATMで引き出し</td><td>20,000円</td><td>外す</td></tr>
+            <tr><td>口座：電気代の引き落とし</td><td>9,000円</td><td>支出</td></tr>
+            <tr><td>カード：スーパー</td><td>18,000円</td><td>支出</td></tr>
+            <tr><td>カード：ドラッグストア</td><td>6,000円</td><td>支出</td></tr>
+            <tr><td>カード：通信会社</td><td>3,000円</td><td>支出</td></tr>
+            <tr><td>カード：電子マネーへのチャージ</td><td>10,000円</td><td>外す</td></tr>
+            <tr><td>カード：通販</td><td>8,000円</td><td>支出</td></tr>
+            <tr><td>カード：通販の返金</td><td>−3,000円</td><td>支出から引く</td></tr>
+            <tr><td>電子マネー：利用履歴の合計</td><td>7,000円</td><td>支出</td></tr>
+            <tr><td>現金：レシートの合計</td><td>12,000円</td><td>支出</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        金額をそのまま足すと、返金を除いた12行で228,000円になる。内訳は口座が164,000円、カードが45,000円、電子マネーと現金が19,000円だ。ここから引き落とし45,000円、振替30,000円、引き出し20,000円、チャージ10,000円を外し、返金3,000円を引くと、120,000円が残る。
+      </p>
+      <p>
+        数えた120,000円の中身は、口座から直接払った69,000円、カードの利用から返金を引いた32,000円、電子マネーと現金で使った19,000円だ。
+      </p>
+      <figure class="fig-box" data-fig="stack">
+        <figcaption class="fig-title">支出の合計120,000円の内訳（架空の見本）</figcaption>
+        <div class="fig-stack" role="img" aria-label="口座から直接の支払いが69,000円で57.5%、カードの利用が32,000円で26.7%、電子マネーと現金が19,000円で15.8%">
+          <span class="fig-c1" style="width:57.5%"></span><span class="fig-c2" style="width:26.7%"></span><span class="fig-c3" style="width:15.8%"></span>
+        </div>
+        <div class="fig-legend">
+          <i class="fig-c1"></i><span>口座から直接（家賃・電気代）</span><span><b>69,000円</b></span>
+          <i class="fig-c2"></i><span>カードの利用（返金を引いた額）</span><span><b>32,000円</b></span>
+          <i class="fig-c3"></i><span>電子マネーと現金</span><span><b>19,000円</b></span>
+        </div>
+      </figure>
+      <p>
+        見本では、引き出した20,000円に対してレシートは12,000円分しかない。差の8,000円は、手元に残っているのか、記録のない支払いに使ったのかを自分で確かめる。使っていたなら、支出の合計は120,000円より大きくなる。
+      </p>
+      <p>
+        チャージ10,000円と利用履歴7,000円の差の3,000円は、電子マネーの残高として残っている想定だ。残高が翌月に使われれば、翌月の支出として数える。
+      </p>
+
+      <h2 id="h2-4">AIに渡す前に、明細から消す列</h2>
+      <p>
+        銀行の明細には、カードの明細より相手の分かる情報が多い。振込の行には自分や他人の名義が載ることがあり、表の上には支店名や口座番号が付く。AIに渡すのは、日付、摘要、出金、入金の4列にし、どの明細かを示す「口座」「カード」の列を足す。
+      </p>
+      <ul>
+        <li><strong>消すもの</strong>：口座番号、支店名、カード番号、残高の列、氏名</li>
+        <li><strong>置き換えるもの</strong>：振込の相手の名義は「家賃の振込」「本人の口座」のように用途に書き換える</li>
+        <li><strong>ぼかす行</strong>：病院名や保育の施設名など、家族の事情が分かる行は費目の名前だけにする</li>
+      </ul>
+      <p>
+        明細をさかのぼれる期間や、保存できる形式は、会社や月によって違う。使うカードと銀行の会員ページで先に確かめる。毎月まとめる習慣にしておくと、古い月の明細を後から打ち直す手間を避けやすい。
+      </p>
+      <p>
+        入力した内容の扱いも、渡す前に確かめる。たとえばOpenAI社の対話型AIは、<a href="https://help.openai.com/ja-jp/articles/7730893-data-controls-faq" target="_blank" rel="noopener">データ管理の公式ヘルプ</a>に、設定の「データ管理」で「すべてのユーザー向けにモデルを改善する」をオフにできると書かれている（2026年12月24日確認）。使えるプランや画面の表記は変わることがある。ほかのAIを使うなら、そのサービスの公式ヘルプを読む。
+      </p>
+
+      <h2 id="h2-5">AIへの頼み方と、分類の5手順</h2>
+      <p>
+        頼み方で大事なのは、合計を聞かないことと、分類に理由を付けさせることだ。次の文をそのまま使える。
+      </p>
+      <p>
+        「次の表は、口座とカードの明細です。列は通し番号、明細の種類、日付、摘要、出金、入金です。各行を『支出』『引き落とし（カード代金）』『口座間の振替』『現金引き出し』『チャージ』『返金』『収入』『判断できない』のどれか1つに分けて、理由を1行で付けてください。行は削除も統合もせず、渡した順番のまま返してください。摘要から分からない行は推測せず『判断できない』にしてください。合計は計算しないでください」
+      </p>
+      <ol class="fig-steps" data-fig="steps">
+        <li><strong>明細を集める</strong>同じ月の口座、カード、電子マネー、現金の記録をそろえる。カードは利用日で区切る。</li>
+        <li><strong>列をそろえて消す</strong>口座番号や名義を消し、行に通し番号を振る。</li>
+        <li><strong>AIに分類させる</strong>8つの区分のどれかと理由を出させる。</li>
+        <li><strong>判断できない行を自分で決める</strong>通帳やアプリで中身を確かめ、区分を書き込む。</li>
+        <li><strong>表計算で足す</strong>支出の区分を足し、返金を引く。費目分けはその後にする。</li>
+      </ol>
+      <p>
+        同じ依頼文を毎月使うなら、区分の名前を変えないでおくと前の月と比べやすい。AIへの作業の渡し方を雛形で持っておきたい人は、<a href="kindle-books.html">Kindle本の紹介ページ</a>から、テンプレートの本の内容を確かめてほしい。家計の明細の分類に絞った本ではない。
+      </p>
+
+      <h2 id="h2-6">合計は行数・内訳・残高の3か所で確かめる</h2>
+      <p>
+        分類の表が整って見えても、行が落ちていたり、金額が写し違っていたりすることはありうる。確かめる場所は3つに決めておく。
+      </p>
+      <div class="fig-compare" data-fig="compare">
+        <div><small>AIに任せる</small><b>行ごとの区分と理由・判断できない行の抜き出し</b></div>
+        <div><small>自分で確かめる</small><b>行数・区分ごとの合計・口座の残高の動き</b></div>
+      </div>
+      <p>
+        1つ目は行数だ。渡した通し番号が、抜けも重なりもなく戻っているかを見る。
+      </p>
+      <p>
+        2つ目は区分ごとの合計だ。表計算ソフトで区分ごとに足し、全区分を足した額が元の表の合計と合うかを確かめる。出金と入金は別々に足す。見本なら、返金を引く前の支出123,000円と、外した行の105,000円を足して228,000円に戻る。返金の3,000円は入金の側にある。
+      </p>
+      <p>
+        3つ目は口座の残高だ。AIに渡す表からは残高を消すので、手元の明細で「月初の残高＋入金−出金＝月末の残高」が成り立つかを見る。合わなければ、出力の期間がずれているか、行が欠けている。
+      </p>
+      <p>
+        合計が固まってから、費目ごとの見直しに進む。手をつける費目の選び方は<a href="fixed-cost-review-order.html">固定費の見直しの順番の記事</a>で扱った。費目と金額だけを渡して相談する方法は<a href="ai-household-review-hand-over-and-check.html">家計の見直しをAIに頼む記事</a>に、年に数回しか来ない支払いの並べ方は<a href="ai-annual-irregular-expense-calendar.html">特別費の支払いカレンダーの記事</a>に書いた。
+      </p>
+
+      <h2 id="h2-7">やってみた結果と、この方法が向く人</h2>
+      <p>
+        架空の見本で手順を当てはめた結果は、返金を除く12行の単純な足し算が228,000円、区分した後の支出が120,000円だった。差の108,000円は、費目をいくら細かく分けても消えない。先に行を区分する理由はここにある。実際の明細では行の数も割合も違うので、かかる時間と金額の目安は示さない。
+      </p>
+      <p>
+        使う道具は、銀行とカード会社の明細、手持ちの対話型AI、表計算ソフトだ。AIの料金や無料で使える範囲は変わるので、各サービスの公式ページで確かめてほしい。
+      </p>
+      <ul>
+        <li><strong>向く人</strong>：カードと口座と電子マネーを併用していて、月の支出がいくらか言い切れない人</li>
+        <li><strong>要らない人</strong>：家計簿アプリで振替と引き落としの設定が済んでいて、合計が残高の動きと合っている人</li>
+        <li><strong>向かない人</strong>：明細を外部のサービスに渡すことに抵抗がある人。区分の列を手で埋めても、考え方は同じように使える</li>
+      </ul>
+      <p>
+        今日できる一歩は、直近の引き落とし日の行を1つ見つけて、家計の表で支出に入っていないかを確かめることだ。
+      </p>
+
+      <h2 id="h2-8">よくある質問</h2>
+      <h3>Q. カードの引き落としは支出に入れますか？</h3>
+      <p>A. カードの利用明細を1行ずつ数えるなら、銀行口座からの引き落としの行は入れない。同じ買い物を2回数えることになる。利用明細が手に入らないカードがある場合は、引き落としの行を1回だけ数え、内訳は不明と書く。</p>
+      <h3>Q. ATMで引き出した現金はどう数えますか？</h3>
+      <p>A. レシートなどで使い道が分かる分を支出に数え、引き出しの行は数えない。記録がまったくない場合は、引き出した額を「現金の不明分」として1回だけ数える。AIに使い道を推測させない。</p>
+      <h3>Q. AIが出した合計は、そのまま使ってよいですか？</h3>
+      <p>A. そのまま使わない。AIには行の分類を頼み、合計は表計算ソフトで自分で足す。渡した行数と返ってきた行数、分類ごとの合計を足した額が全体と合うかを確かめる。</p>
+      <p>
+        この記事は手順の提案で、特定のAIサービスやカード会社をすすめるものではない。移住や家計の本とテンプレートは<a href="store.html">ストア</a>に、ほかの記事は<a href="complete-guide.html#cat-work">完全ガイドの仕事・ブログ運営カテゴリ</a>にまとめている。
+      </p>
+
+    </div>
+
+  </article>
+
+  <aside class="article-end-cta">
+    <a class="sim-article-cta sim-article-cta-bottom" href="fire-simulator.html" data-cta-location="article_bottom">
+      <p class="sim-article-cta-label">FIRE SIMULATOR</p>
+      <p class="sim-article-cta-title">ここまでの数字を、自分の家計に置き換えてみる</p>
+      <p class="sim-article-cta-desc">家賃・生活費・教育費を入力すると、いまの場所に住み続けた場合と地方移住した場合で、FIRE到達年数がどれだけ変わるかを無料で比較できます。</p>
+      <span class="sim-article-cta-btn">無料で試算する ›</span>
+    </a>
+  </aside>
+
+  <!-- kindle-books-page-link -->
+  <p class="kb-article-link"><a href="kindle-books.html">著者のKindle本2冊の内容・章構成・どちらから読むかは「Kindle本の紹介ページ」にまとめています ›</a></p>
+
+  <div class="post-extras">
+    <div id="related-posts" class="related-posts"></div>
+    <div id="profile-cta" class="profile-cta-card"></div>
+  </div>
+
+  <nav class="article-nav">
+    <a class="nav-prev" href="kanazawa-relocation-mynumber-card-continuation-deadlines.html">&larr; 【移住手続き】金沢の転入届でマイナンバーカードを失効させない｜14日・30日・90日の期限</a>
+  </nav>
+  <footer class="site-footer">
+      © Taisha ／ <a href="store.html" class="product-cta-link" id="footer_products_link">ストア</a> ／ <a href="profile.html">プロフィール</a> ／ <a href="privacy-policy.html">プライバシーポリシー</a> ／ <a href="tokushoho.html">特定商取引法に基づく表記</a>
+    </footer>
+
+</div>
+<script src="related-posts.js"></script>
+<script src="store-bar.js" defer></script>
+</body>
+</html>
