@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img" aria-label="硬貨が矢印で戻っていく図と、3年と5年の区切りを示す帯"><title>硬貨が矢印で戻っていく図と、3年と5年の区切りを示す帯</title><rect width="132" height="100" fill="#fbfaf7"/>
+<circle cx="92" cy="34" r="20" fill="#e7d6a6" stroke="#8f6f22" stroke-width="2"/>
+<circle cx="92" cy="34" r="13" fill="none" stroke="#b8912f" stroke-width="1.5"/>
+<g stroke="#8f6f22" stroke-width="2" stroke-linecap="round"><path d="M86 26 l6 8 l6 -8 M92 34 v9 M87 35 h10 M87 39 h10" fill="none"/></g>
+<path d="M66 34 H36 a12 12 0 0 0 -12 12 v6" fill="none" stroke="#b8912f" stroke-width="3" stroke-linecap="round"/>
+<path d="M17 47 l7 10 l7 -10" fill="none" stroke="#b8912f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="12" y="68" width="56" height="12" fill="#b8912f"/>
+<rect x="68" y="68" width="34" height="12" fill="#e7d6a6"/>
+<rect x="102" y="68" width="18" height="12" fill="#e7e5df"/>
+<g stroke="#8f6f22" stroke-width="2" stroke-linecap="round"><line x1="68" y1="63" x2="68" y2="86"/><line x1="102" y1="63" x2="102" y2="86"/></g>
+</svg>
