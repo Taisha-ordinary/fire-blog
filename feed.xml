@@ -6,7 +6,15 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 25 Dec 2026 18:10:46 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 18:12:39 +0900</lastBuildDate>
+  <item>
+    <title>金沢のスマホ代をAIで点検｜請求の行を消える・残る・増えるの3つに分ける</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/ai-mobile-bill-line-items-keep-or-drop.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-mobile-bill-line-items-keep-or-drop.html</guid>
+    <pubDate>Sat, 26 Dec 2026 21:00:00 +0900</pubDate>
+    <category>仕事・ブログ運営</category>
+    <description>今の請求と新しい基本料金を比べるだけでは、下がる額を大きく見込みやすい。請求の行をAIに3つに分けさせ、端末代やセット割を含めて前後の合計を比べる手順をまとめた。</description>
+  </item>
   <item>
     <title>移住支援金は返すことがある？3年・5年の返還条件と受け取る前の確認5点</title>
     <link>https://taisha-ordinary.github.io/fire-blog/relocation-support-money-repayment-conditions.html</link>
