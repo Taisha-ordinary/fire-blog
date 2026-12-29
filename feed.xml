@@ -6,7 +6,15 @@
   <atom:link href="https://taisha-ordinary.github.io/fire-blog/feed.xml" rel="self" type="application/rss+xml" />
   <description>移住・お金とFIRE・仕事やブログ運営・金沢での暮らし。自由とつながりを大切にする、等身大のFIRE生活を実体験をもとに記録していきます。</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 28 Dec 2026 18:10:39 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 18:10:38 +0900</lastBuildDate>
+  <item>
+    <title>金沢に移る人の退去精算書はAIで点検｜国の事例は借主負担9.2万円</title>
+    <link>https://taisha-ordinary.github.io/fire-blog/ai-move-out-settlement-statement-check.html</link>
+    <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/ai-move-out-settlement-statement-check.html</guid>
+    <pubDate>Tue, 29 Dec 2026 21:00:00 +0900</pubDate>
+    <category>仕事・ブログ運営</category>
+    <description>退去の精算書は、合計より部位・範囲・経過年数・特約を見る。国土交通省のケーススタディを使い、AIに整理と質問づくりを任せて自分で検算する手順をまとめた。</description>
+  </item>
   <item>
     <title>金沢の賃貸初期費用の見積書をAIで仕分ける｜仲介手数料は1.1か月分が上限</title>
     <link>https://taisha-ordinary.github.io/fire-blog/ai-rental-initial-cost-estimate-three-groups.html</link>
