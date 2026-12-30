@@ -533,7 +533,7 @@
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/job-change-vs-side-hustle-order.html</guid>
     <pubDate>Tue, 08 Sep 2026 21:00:00 +0900</pubDate>
     <category>仕事・ブログ運営</category>
-    <description>厚労省調査では転職で年収が増えた人は40.5%。転職4回・複業歴1年の実体験から、資産形成のためどちらを先に動くべきか判断基準を公開する。</description>
+    <description>厚労省調査では転職で年収が増えた人は40.5%。転職4回の経験から、資産形成のためどちらを先に動くべきか判断基準を公開する。</description>
   </item>
   <item>
     <title>FIREの年金受給は何歳から？繰り上げ・繰り下げを資産6,100万円台で判断する</title>
@@ -837,7 +837,7 @@
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/nisa-ideco-priority.html</guid>
     <pubDate>Mon, 20 Jul 2026 21:00:00 +0900</pubDate>
     <category>お金・FIRE</category>
-    <description>世帯年収1,700万円前後、NISA年間360万円・iDeCo月2万円台の非課税枠、地方移住しFIREを目指す会社員はどちらを優先すべきか判断基準を整理する。</description>
+    <description>世帯年収1,700万円前後、NISAの年間投資枠360万円と、iDeCoの掛金上限・所得控除を比べる。地方移住しFIREを目指す会社員はどちらを優先すべきか判断基準を整理する。</description>
   </item>
   <item>
     <title>近江町市場とスーパー、金沢移住者はどう使い分ける？食費月7万円の内訳と判断基準</title>
@@ -848,12 +848,12 @@
     <description>金沢移住3年目、食費は月7万円（東京時代は9万円）。近江町市場とスーパーの使い分け基準を、フルリモートワーカーならではの視点で公開する。</description>
   </item>
   <item>
-    <title>複業の確定申告、会社員は所得20万円から？月4.2万円の内訳で判断ラインを整理する</title>
+    <title>複業の確定申告、会社員は所得20万円を超えたら必要？収入と所得の違いと申告の流れ</title>
     <link>https://taisha-ordinary.github.io/fire-blog/side-hustle-tax-filing-rule.html</link>
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/side-hustle-tax-filing-rule.html</guid>
     <pubDate>Tue, 14 Jul 2026 21:00:00 +0900</pubDate>
     <category>仕事・ブログ運営</category>
-    <description>会社員が複業をすると確定申告が必要になるのは所得20万円から。複業歴1年、月4.2万円の内訳を年間換算し、収入と所得の違い・申告の流れを整理する。</description>
+    <description>給与が1か所で全額が源泉徴収の対象の会社員は、給与所得・退職所得以外の所得の合計が年20万円を超えると、原則として確定申告が必要。収入と所得の違い、数え方、申告の流れを整理する。</description>
   </item>
   <item>
     <title>金沢移住で車の維持費は年間いくら？3年間の概算24万円を項目別に公開</title>
@@ -885,7 +885,7 @@
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/side-hustle-startup-comparison.html</guid>
     <pubDate>Wed, 08 Jul 2026 21:00:00 +0900</pubDate>
     <category>仕事・ブログ運営</category>
-    <description>地方移住×フルリモート3年目、複業3種の初期費用は実質0円。収益化までは即日〜3ヶ月、月間収入と伸びしろを実額で比較する。</description>
+    <description>地方移住×フルリモート3年目、複業3種の初期費用は実質0円。業務委託・ポイ活・ブログを、収入になるまでの早さと伸びしろで比較する。</description>
   </item>
   <item>
     <title>金沢移住の除雪費は年間いくら？雪国3年目のランニングコスト概算6.8万円を公開</title>
@@ -901,7 +901,7 @@
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/furusato-nozei-for-rural-movers.html</guid>
     <pubDate>Mon, 06 Jul 2026 21:00:00 +0900</pubDate>
     <category>お金・FIRE</category>
-    <description>世帯年収1,700万円前後、ふるさと納税の年間寄付上限は約28万円。金沢移住3年目の実際の寄付先・返礼品・還元率を数字で公開する。</description>
+    <description>ふるさと納税の控除の上限は、世帯ではなく寄付する本人の年収などで決まる。金沢移住3年目、2025年に寄付した24万円の寄付先・返礼品・還元率を数字で公開する。</description>
   </item>
   <item>
     <title>移住3年で資産はどう増えた？4,200万円から6,100万円台までの推移</title>
@@ -912,12 +912,12 @@
     <description>地方移住3年で世帯資産は4,200万円から5,800万円台へ。積立を続けた現在は6,100万円台。インデックス投資の実績と、FIRE目標を7,000万円へ引き上げた経緯を数字で公開する。</description>
   </item>
   <item>
-    <title>地方移住×フルリモートワーカーの複業事情：月4.2万円の内訳と時間配分</title>
+    <title>地方移住×フルリモートワーカーの複業事情：金沢で続ける3種類の役割と時間配分</title>
     <link>https://taisha-ordinary.github.io/fire-blog/side-hustle-remote-worker-kanazawa.html</link>
     <guid isPermaLink="true">https://taisha-ordinary.github.io/fire-blog/side-hustle-remote-worker-kanazawa.html</guid>
     <pubDate>Sun, 05 Jul 2026 21:00:00 +0900</pubDate>
     <category>仕事・ブログ運営</category>
-    <description>金沢移住×フルリモート歴3年、複業歴1年で月4.2万円の副収入。地方移住者ならではの複業の始め方と時間配分を実額で公開する。</description>
+    <description>金沢に移住してフルリモートで働く会社員の複業事情。業務委託・ブログ・ポイ活の3種類の役割と、週4時間の配分、収入の扱い方を整理する。</description>
   </item>
   <item>
     <title>地方移住で子育て費用はどう変わる？金沢の未就学児育児のリアルな支出内訳</title>
