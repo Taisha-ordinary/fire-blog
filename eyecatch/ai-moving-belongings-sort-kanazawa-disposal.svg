@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 100" role="img">
+  <title>持ち物を4つの箱に仕分ける</title>
+  <rect width="132" height="100" fill="#fbfaf7"/>
+  <path d="M66 10 V24 M66 24 L22 40 M66 24 L52 40 M66 24 L80 40 M66 24 L110 40" fill="none" stroke="#e7d6a6" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="66" cy="12" r="6" fill="#b8912f" stroke="#8f6f22" stroke-width="2"/>
+  <rect x="9" y="48" width="26" height="28" rx="2" fill="#e7d6a6" stroke="#8f6f22" stroke-width="2.2"/>
+  <rect x="38" y="48" width="26" height="28" rx="2" fill="none" stroke="#8f6f22" stroke-width="2.2"/>
+  <rect x="68" y="48" width="26" height="28" rx="2" fill="none" stroke="#b8912f" stroke-width="2.2"/>
+  <rect x="97" y="48" width="26" height="28" rx="2" fill="none" stroke="#b8912f" stroke-width="2.2" stroke-dasharray="4 3"/>
+  <path d="M9 56 H35 M38 56 H64 M68 56 H94" stroke="#b8912f" stroke-width="1.8"/>
+  <path d="M106 59 C106 53 115 53 115 59 C115 63 110 63 110 67" fill="none" stroke="#8f6f22" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="110" cy="72" r="1.6" fill="#8f6f22"/>
+  <path d="M10 86 H122" stroke="#e7e5df" stroke-width="3" stroke-linecap="round"/>
+</svg>
